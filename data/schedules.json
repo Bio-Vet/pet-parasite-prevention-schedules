@@ -1,0 +1,1606 @@
+{
+  "meta": {
+    "name": "pet-parasite-prevention-schedules",
+    "description": "Vet-reviewed typical parasite prevention schedules for dogs, cats, rabbits and ferrets: deworming, flea/tick prevention, heartworm — intervals, first-treatment age, seasonality with Russia-specific notes",
+    "version": "1.0.0",
+    "license": "CC-BY-4.0",
+    "attribution": "BioVet veterinary clinic network, Moscow — https://bio.vet",
+    "reviewed_by": "BioVet veterinary clinic network, Moscow — dog and cat schedules reviewed by practising veterinarians",
+    "last_review": "2026-08-20",
+    "disclaimer": "Typical prevention schedules for healthy animals. Exact products, doses and frequency are chosen by a veterinarian based on the animal's weight, age, lifestyle and region. Educational data — not a substitute for veterinary advice.",
+    "review_status": {
+      "dog": "reviewed 2026-08-20",
+      "cat": "reviewed 2026-08-20",
+      "rabbit": "pending review by an exotics vet",
+      "ferret": "pending review by an exotics vet"
+    }
+  },
+  "schedules": [
+    {
+      "id": "dog-helminths-puppy",
+      "species": "dog",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (roundworms, hookworms)",
+        "ru": "Кишечные гельминты (круглые черви, анкилостомы)"
+      },
+      "life_stage": "puppy",
+      "category": "routine",
+      "first_treatment_age_weeks": 2,
+      "schedule": {
+        "interval": "every-2-weeks",
+        "interval_note": {
+          "en": "Start at 2 weeks of age, repeat every 2 weeks until about 12 weeks (roughly 2 weeks past weaning).",
+          "ru": "Начать с 2-недельного возраста, повторять каждые 2 недели примерно до 12 недель (около 2 недель после отъёма)."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "In Russia Toxocara canis is widespread in urban dog populations, and soil in city parks and courtyards is commonly contaminated with eggs; puppies from private sellers and markets often arrive untreated, so the schedule is started from scratch rather than assumed done.",
+        "ru": "В России Toxocara canis широко распространена среди городских собак, почва парков и дворов часто обсеменена яйцами; щенки «с рук» и с рынков нередко приезжают необработанными, поэтому схему начинают с нуля, а не считают выполненной."
+      },
+      "why": {
+        "en": "Puppies are commonly infected with roundworms before birth through the placenta and after birth through the dam's milk, so treatment must begin before worm eggs ever appear in the puppy's faeces.",
+        "ru": "Щенки часто заражаются круглыми червями ещё внутриутробно через плаценту и после рождения с молоком матери, поэтому обработку начинают до того, как яйца гельминтов вообще появятся в кале щенка."
+      },
+      "notes": {
+        "en": "The nursing dam is treated at the same visits as the litter, since she is the main source of reinfection. Plan deworming so the last dose before the first vaccination falls 10–14 days ahead of the vaccine visit; a heavily parasitised puppy responds worse to vaccination.",
+        "ru": "Кормящую суку обрабатывают одновременно с помётом — именно она главный источник повторного заражения. Дегельминтизацию планируют так, чтобы последняя обработка перед первой прививкой пришлась за 10–14 дней до визита: сильно заражённый щенок хуже отвечает на вакцину."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Ascarid",
+          "url": "https://capcvet.org/guidelines/ascarid/"
+        },
+        {
+          "title": "VCA Animal Hospitals: Roundworm Infection in Dogs",
+          "url": "https://vcahospitals.com/know-your-pet/roundworm-infection-in-dogs"
+        }
+      ]
+    },
+    {
+      "id": "dog-helminths-young",
+      "species": "dog",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (roundworms, hookworms, whipworms)",
+        "ru": "Кишечные гельминты (круглые черви, анкилостомы, власоглавы)"
+      },
+      "life_stage": "young",
+      "category": "routine",
+      "first_treatment_age_weeks": 12,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Monthly from about 12 weeks until 6 months of age, then switch to the adult schedule.",
+          "ru": "Ежемесячно примерно с 12 недель до 6 месяцев, затем переход на взрослую схему."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Young dogs in Russian cities are typically socialised in shared courtyards and dog parks where soil contamination with ascarid eggs is high, which is why the monthly rhythm is kept through the whole growth period rather than stopped after the puppy series.",
+        "ru": "Молодые собаки в российских городах гуляют в общих дворах и на площадках, где почва сильно обсеменена яйцами аскарид, поэтому ежемесячный ритм сохраняют весь период роста, а не бросают после щенячьей серии."
+      },
+      "why": {
+        "en": "Growing dogs remain more susceptible to roundworm infection than adults and explore the environment intensively, so a monthly interval bridges the gap between the puppy series and adult routine care.",
+        "ru": "Растущие собаки восприимчивее взрослых к заражению круглыми червями и активно исследуют среду, поэтому ежемесячный интервал закрывает промежуток между щенячьей серией и взрослой рутинной схемой."
+      },
+      "notes": {
+        "en": "If a booster vaccination is planned in this period, time one of the monthly treatments 10–14 days before the vaccine visit instead of adding an extra dose. Faecal testing can replace calendar treatments where the owner prefers a test-based approach agreed with the veterinarian.",
+        "ru": "Если в этот период планируется ревакцинация, одну из ежемесячных обработок сдвигают на 10–14 дней до визита, а не добавляют лишнюю. По согласованию с врачом календарные обработки можно заменить регулярными анализами кала."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Ascarid",
+          "url": "https://capcvet.org/guidelines/ascarid/"
+        }
+      ]
+    },
+    {
+      "id": "dog-helminths-adult-routine",
+      "species": "dog",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (roundworms and tapeworms)",
+        "ru": "Кишечные гельминты (круглые и ленточные черви)"
+      },
+      "life_stage": "adult",
+      "category": "routine",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "quarterly",
+        "interval_note": {
+          "en": "At least 4 treatments per year (every 3 months) for a typical urban pet dog; frequency is raised or lowered after an individual risk assessment.",
+          "ru": "Не реже 4 обработок в год (раз в 3 месяца) для типичной городской собаки-компаньона; частоту повышают или снижают после оценки индивидуального риска."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Quarterly deworming is the de-facto standard in Russian small-animal practice for pet dogs; regular faecal testing as an alternative is offered by clinics but rarely chosen by owners, so the calendar scheme remains the practical default.",
+        "ru": "Ежеквартальная дегельминтизация — фактический стандарт российской практики для собак-компаньонов; регулярные анализы кала как альтернатива в клиниках доступны, но владельцы выбирают их редко, поэтому календарная схема остаётся практическим дефолтом."
+      },
+      "why": {
+        "en": "Adult dogs continuously pick up worm eggs and larvae from soil, other dogs' faeces and prey, and regular treatment keeps environmental egg shedding low and protects family members from zoonotic roundworm larvae.",
+        "ru": "Взрослые собаки постоянно получают яйца и личинки гельминтов из почвы, чужого кала и добычи; регулярная обработка снижает обсеменение среды яйцами и защищает членов семьи от зоонозных личинок аскарид."
+      },
+      "notes": {
+        "en": "International guidance treats 4 times a year as the minimum for average-risk dogs; households with small children, raw-fed dogs and active scavengers warrant monthly treatment instead. Faecal examinations at the same frequency are an accepted substitute when the owner and veterinarian prefer testing over blanket treating.",
+        "ru": "Международные рекомендации считают 4 раза в год минимумом для собак среднего риска; семьям с маленькими детьми, собакам на сыром рационе и любителям подбирать еду показана ежемесячная схема. Анализы кала с той же периодичностью — допустимая замена «слепым» обработкам по договорённости с врачом."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Ascarid",
+          "url": "https://capcvet.org/guidelines/ascarid/"
+        }
+      ]
+    },
+    {
+      "id": "dog-helminths-adult-high-risk",
+      "species": "dog",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms incl. tapeworms (Echinococcus risk group)",
+        "ru": "Кишечные гельминты, включая ленточных (группа риска по эхинококкозу)"
+      },
+      "life_stage": "adult",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Every 4 weeks for high-risk dogs: raw or offal feeding, hunting, catching rodents, free roaming, contact with livestock.",
+          "ru": "Каждые 4 недели для собак высокого риска: сырой рацион и субпродукты, охота, ловля грызунов, свободный выгул, контакт со скотом."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Echinococcosis is endemic in a number of Russian regions (the Volga region, North Caucasus, southern Siberia), mostly in dogs with access to raw slaughter offal or rodents; for such dogs monthly treatment effective against tapeworms is the recommended rhythm.",
+        "ru": "Эхинококкоз эндемичен для ряда регионов России (Поволжье, Северный Кавказ, юг Сибири), в основном у собак с доступом к сырым боенским субпродуктам или грызунам; таким собакам рекомендован ежемесячный ритм обработок, эффективных против ленточных червей."
+      },
+      "why": {
+        "en": "Dogs that eat raw offal, hunt or roam freely reinfect themselves with tapeworms faster than a quarterly scheme can control, and Echinococcus in particular is a serious zoonosis transmitted to humans through dog faeces.",
+        "ru": "Собаки, которые едят сырые субпродукты, охотятся или гуляют свободно, перезаражаются ленточными червями быстрее, чем контролирует квартальная схема, а эхинококк — опасный зооноз, передающийся человеку через фекалии собаки."
+      },
+      "notes": {
+        "en": "The 4-week interval matches the prepatent period of Echinococcus, so treatment stops egg shedding before it starts. The product chosen by the veterinarian must include a tapeworm-effective component (praziquantel class); a roundworm-only scheme does not close this risk. Hand hygiene after handling the dog matters as much as the calendar.",
+        "ru": "Интервал 4 недели соответствует препатентному периоду эхинококка — обработка прерывает выделение яиц до его начала. Препарат, выбранный врачом, должен содержать компонент против ленточных червей (класс празиквантела); схема только от круглых этот риск не закрывает. Гигиена рук после контакта с собакой важна не меньше календаря."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Cestodes (tapeworms)",
+          "url": "https://capcvet.org/guidelines/cestodes/"
+        }
+      ]
+    },
+    {
+      "id": "dog-helminths-before-vaccination",
+      "species": "dog",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (pre-vaccination deworming)",
+        "ru": "Кишечные гельминты (дегельминтизация перед вакцинацией)"
+      },
+      "life_stage": "all",
+      "category": "routine",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "before-vaccination",
+        "interval_note": {
+          "en": "A single treatment 10–14 days before each vaccination visit, unless a recent routine treatment already falls in that window.",
+          "ru": "Однократная обработка за 10–14 дней до каждого визита на вакцинацию, если в это окно не попадает недавняя плановая обработка."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Pre-vaccination deworming 10–14 days ahead is a firmly established rule of Russian clinical practice and is usually checked by the veterinarian before signing the vaccination record, so owners should keep the treatment date documented.",
+        "ru": "Дегельминтизация за 10–14 дней до прививки — устоявшееся правило российской клинической практики; врач обычно проверяет её перед отметкой о вакцинации, поэтому дату обработки стоит фиксировать документально."
+      },
+      "why": {
+        "en": "A significant worm burden diverts and suppresses the immune response, so vaccinating a parasitised dog risks a weaker, shorter-lived protection than the same vaccine given to a treated animal.",
+        "ru": "Значительная глистная инвазия отвлекает и подавляет иммунный ответ, поэтому вакцинация заражённой собаки грозит более слабой и менее стойкой защитой, чем та же вакцина у обработанного животного."
+      },
+      "notes": {
+        "en": "If live worms or segments are seen in faeces after the treatment, the veterinarian usually repeats the dose after about 10 days and may postpone vaccination until the faeces are clean. A dog already on a documented monthly or quarterly schedule does not need an extra dose — the existing calendar covers the window.",
+        "ru": "Если после обработки в кале видны гельминты или членики, врач обычно повторяет обработку примерно через 10 дней и может отложить прививку до чистого кала. Собаке на документированной ежемесячной или квартальной схеме отдельная доза не нужна — окно закрывает действующий календарь."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "WSAVA Vaccination Guidelines",
+          "url": "https://wsava.org/global-guidelines/vaccination-guidelines/"
+        }
+      ]
+    },
+    {
+      "id": "dog-helminths-pregnant",
+      "species": "dog",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (breeding bitches)",
+        "ru": "Кишечные гельминты (племенные суки)"
+      },
+      "life_stage": "pregnant",
+      "category": "routine",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "per-vet-protocol",
+        "interval_note": {
+          "en": "Treat before mating; during pregnancy and lactation only with products licensed for pregnant animals, on a protocol set by the veterinarian, then together with the puppies from their 2nd week.",
+          "ru": "Обработка до вязки; во время беременности и лактации — только препаратами, разрешёнными беременным, по протоколу врача, далее одновременно со щенками с их 2-й недели."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "In Russian breeding practice the pre-mating treatment is often the only one done, while the late-pregnancy protocol that actually reduces transplacental transmission is skipped; discussing it with the veterinarian in advance is the main practical gap to close.",
+        "ru": "В российской племенной практике часто ограничиваются обработкой до вязки, а протокол конца беременности, который реально снижает внутриутробную передачу, пропускают; заранее обсудить его с врачом — главный практический пробел, который стоит закрыть."
+      },
+      "why": {
+        "en": "Dormant roundworm larvae in the bitch's tissues activate during pregnancy and infect puppies through the placenta and milk, so controlling the dam is the only way to reduce infection of the litter.",
+        "ru": "Дремлющие личинки аскарид в тканях суки активируются во время беременности и заражают щенков через плаценту и молоко, поэтому обработка матери — единственный способ снизить заражение помёта."
+      },
+      "notes": {
+        "en": "No standard dewormer fully eliminates dormant larvae, so even a well-treated dam's litter still needs the full puppy schedule from 2 weeks. Product choice in pregnancy is strictly the veterinarian's decision: several common anthelmintic classes are not licensed for pregnant bitches.",
+        "ru": "Ни один стандартный антигельминтик полностью не уничтожает дремлющих личинок, поэтому помёт даже правильно обработанной суки всё равно проходит полную щенячью схему с 2 недель. Выбор препарата при беременности — строго решение врача: ряд распространённых классов антигельминтиков беременным сукам не разрешён."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Ascarid",
+          "url": "https://capcvet.org/guidelines/ascarid/"
+        }
+      ]
+    },
+    {
+      "id": "dog-fleas-ticks-puppy-start",
+      "species": "dog",
+      "parasite": {
+        "type": "fleas-ticks",
+        "en": "Fleas and ticks (first treatments for puppies)",
+        "ru": "Блохи и клещи (первые обработки щенков)"
+      },
+      "life_stage": "puppy",
+      "category": "routine",
+      "first_treatment_age_weeks": 8,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Most flea/tick products are licensed from about 8 weeks of age and a minimum body weight; before that, use a flea comb and treat the environment and the dam instead.",
+          "ru": "Большинство средств от блох и клещей разрешены примерно с 8 недель и минимального веса; до этого — вычёсывание гребнем и обработка среды и матери, а не щенка."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Puppies in Russia typically start walking outside right after the post-vaccination quarantine, which often coincides with the spring tick season, so the first ectoparasite treatment is planned together with the vaccination calendar rather than after the first found tick.",
+        "ru": "Щенки в России обычно начинают гулять сразу после поствакцинального карантина, что часто совпадает с весенним пиком клещей, поэтому первую обработку от эктопаразитов планируют вместе с календарём прививок, а не после первого найденного клеща."
+      },
+      "why": {
+        "en": "Heavy flea infestation can cause anaemia in small puppies, and ticks transmit babesiosis from the very first walks, so protection must be in place before outdoor exposure begins.",
+        "ru": "Сильная блошиная инвазия у маленьких щенков может вызвать анемию, а клещи передают пироплазмоз с самых первых прогулок, поэтому защита должна работать до начала выхода на улицу."
+      },
+      "notes": {
+        "en": "Age and weight limits differ between product classes, so the first product is chosen by the veterinarian, not by the pet-shop shelf. If the litter or the home already has fleas, all animals in the household and the premises are treated at the same time — otherwise the puppy is reinfested within days. Exception confirmed by BioVet veterinarians: fipronil spray (Frontline Spray) is licensed from 2 days of age for both kittens and puppies — use only as agreed with a veterinarian.",
+        "ru": "Возрастные и весовые ограничения различаются между классами средств, поэтому первый препарат выбирает врач, а не полка зоомагазина. Если у помёта или в доме уже есть блохи, одновременно обрабатывают всех животных и помещение — иначе щенок перезаразится за считанные дни. Исключение, подтверждённое врачами БиоВет: спрей с фипронилом (Фронтлайн спрей) разрешён котятам и щенкам уже с 2-дневного возраста — применять только по согласованию с ветеринарным врачом."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL3: Control of Ectoparasites in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl3/"
+        },
+        {
+          "title": "CAPC Guidelines: Fleas",
+          "url": "https://capcvet.org/guidelines/fleas/"
+        }
+      ]
+    },
+    {
+      "id": "dog-fleas-ticks-season-central",
+      "species": "dog",
+      "parasite": {
+        "type": "fleas-ticks",
+        "en": "Fleas and ixodid ticks (season, central Russia)",
+        "ru": "Блохи и иксодовые клещи (сезон, средняя полоса России)"
+      },
+      "life_stage": "all",
+      "category": "seasonal",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "season-long-monthly",
+        "interval_note": {
+          "en": "Continuous protection through the whole season, renewed at the interval of the chosen product class (typically monthly); start before the first warm days, not after the first tick.",
+          "ru": "Непрерывная защита весь сезон с обновлением по интервалу выбранного класса средства (обычно ежемесячно); начинать до первых тёплых дней, а не после первого клеща."
+        }
+      },
+      "seasonality": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "en": "Central Russia: April–October, with tick activity peaks in May and August–September.",
+        "ru": "Средняя полоса России: апрель–октябрь, пики активности клещей — май и август–сентябрь."
+      },
+      "russia_notes": {
+        "en": "Ticks in central Russia wake at sustained temperatures around +5 °C and are abundant in city parks, courtyards and dacha plots — not only in forests; warm autumns keep them active into late October, so protection is not stopped at the first cold night.",
+        "ru": "Клещи в средней полосе просыпаются при устойчивых +5 °C и обильны в городских парках, дворах и на дачных участках, а не только в лесу; тёплая осень держит их активными до конца октября, поэтому защиту не бросают после первой холодной ночи."
+      },
+      "why": {
+        "en": "Ixodid ticks in central Russia transmit canine babesiosis (piroplasmosis), one of the most dangerous seasonal dog diseases, while fleas cause allergic dermatitis and carry tapeworm larvae, so season-long coverage is essential.",
+        "ru": "Иксодовые клещи в средней полосе передают пироплазмоз — одну из самых опасных сезонных болезней собак, а блохи вызывают аллергический дерматит и переносят личинок огуречного цепня, поэтому нужна защита на весь сезон."
+      },
+      "notes": {
+        "en": "Different product classes protect for different periods, so the renewal date is taken from the specific product chosen with the veterinarian, and a gap of even one week during the May or late-summer peak is the typical history behind a babesiosis case. Bathing and swimming can shorten the protection of some external products.",
+        "ru": "Разные классы средств защищают разный срок, поэтому дату обновления берут по конкретному препарату, выбранному с врачом; разрыв даже в неделю на майском или позднелетнем пике — типичная предыстория пироплазмоза. Купание может сокращать срок действия части наружных средств."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL3: Control of Ectoparasites in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl3/"
+        },
+        {
+          "title": "CAPC Guidelines: Ticks",
+          "url": "https://capcvet.org/guidelines/ticks/"
+        },
+        {
+          "title": "ESCCAP GL5: Control of Vector-Borne Diseases in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl5/"
+        }
+      ]
+    },
+    {
+      "id": "dog-fleas-ticks-season-south",
+      "species": "dog",
+      "parasite": {
+        "type": "fleas-ticks",
+        "en": "Fleas and ixodid ticks (season, southern Russia)",
+        "ru": "Блохи и иксодовые клещи (сезон, юг России)"
+      },
+      "life_stage": "all",
+      "category": "seasonal",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "season-long-monthly",
+        "interval_note": {
+          "en": "Continuous protection March–November, renewed at the product-class interval (typically monthly); in mild winters the veterinarian may advise not to pause at all.",
+          "ru": "Непрерывная защита март–ноябрь с обновлением по интервалу класса средства (обычно ежемесячно); в мягкие зимы врач может рекомендовать не прерываться вовсе."
+        }
+      },
+      "seasonality": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "en": "Southern Russia (Krasnodar Krai, Rostov, Crimea, North Caucasus): March–November, near year-round in warm winters.",
+        "ru": "Юг России (Краснодарский край, Ростовская область, Крым, Северный Кавказ): март–ноябрь, в тёплые зимы — почти круглый год."
+      },
+      "russia_notes": {
+        "en": "In the south of Russia the tick season starts a month or more earlier and ends later than in central regions, and the local tick fauna additionally carries ehrlichiosis and anaplasmosis agents, so the calendar from Moscow-based advice cannot be copied southward unchanged.",
+        "ru": "На юге России сезон клещей начинается на месяц и более раньше и заканчивается позже, чем в средней полосе, а местная фауна клещей дополнительно переносит возбудителей эрлихиоза и анаплазмоза, поэтому «московский» календарь нельзя переносить на юг без поправок."
+      },
+      "why": {
+        "en": "The long warm season in southern regions keeps ticks and fleas active for nine or more months, and tick-borne infections there include babesiosis plus additional pathogens, so the protection window must be much wider than in central Russia.",
+        "ru": "Долгий тёплый сезон на юге держит клещей и блох активными девять и более месяцев, а клещевые инфекции там включают пироплазмоз и дополнительные патогены, поэтому окно защиты должно быть заметно шире, чем в средней полосе."
+      },
+      "notes": {
+        "en": "Dogs living in the south are also candidates for heartworm prevention over the same months — the two schedules are usually combined into one visit plan. After any trip to reed beds, vineyards or steppe areas an additional manual tick check is worthwhile even with treatment on board.",
+        "ru": "Собаки на юге — одновременно кандидаты на профилактику дирофиляриоза в те же месяцы, обе схемы обычно объединяют в один план визитов. После выездов в плавни, виноградники и степь стоит дополнительно осматривать собаку руками даже на фоне обработки."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL3: Control of Ectoparasites in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl3/"
+        },
+        {
+          "title": "ESCCAP GL5: Control of Vector-Borne Diseases in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl5/"
+        }
+      ]
+    },
+    {
+      "id": "dog-fleas-ticks-yearround",
+      "species": "dog",
+      "parasite": {
+        "type": "fleas-ticks",
+        "en": "Fleas and ticks (year-round protection)",
+        "ru": "Блохи и клещи (круглогодичная защита)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Year-round renewal at the product-class interval for dogs whose flea or tick exposure does not stop in winter.",
+          "ru": "Круглогодичное обновление по интервалу класса средства для собак, чей контакт с блохами или клещами зимой не прекращается."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "In Russian apartment blocks fleas overwinter in heated basements and reach flats via cats, shoes and dust, and mild thaw winters in central Russia now regularly produce active ticks during warm spells in November–February; many Moscow clinics have therefore shifted to advising year-round coverage.",
+        "ru": "В российских многоквартирных домах блохи зимуют в отапливаемых подвалах и попадают в квартиры через кошек, обувь и пыль, а мягкие зимы с оттепелями в средней полосе регулярно дают активных клещей в тёплые окна ноября–февраля; поэтому многие московские клиники перешли на рекомендацию круглогодичной защиты."
+      },
+      "why": {
+        "en": "A flea population established indoors breeds in winter regardless of the weather outside, and interrupted protection lets one warm winter week restart tick exposure, so year-round dosing removes the guesswork about season boundaries.",
+        "ru": "Блошиная популяция в помещении размножается зимой независимо от погоды на улице, а перерыв в защите позволяет одной тёплой зимней неделе вернуть риск клещей, поэтому круглогодичная схема убирает гадание о границах сезона."
+      },
+      "notes": {
+        "en": "International guidance treats year-round ectoparasite protection as the default and seasonal breaks as the exception justified by climate. It particularly suits dogs travelling south in winter, living with cats that go outside, or with any history of flea allergy dermatitis, where a single missed month can restart the itch cycle.",
+        "ru": "Международные рекомендации считают круглогодичную защиту от эктопаразитов вариантом по умолчанию, а сезонные перерывы — исключением, оправданным климатом. Особенно она подходит собакам, зимующим на юге, живущим с гуляющими кошками или с блошиным аллергодерматитом в анамнезе, где один пропущенный месяц возвращает зуд."
+      },
+      "sources": [
+        {
+          "title": "CAPC Guidelines: Fleas",
+          "url": "https://capcvet.org/guidelines/fleas/"
+        },
+        {
+          "title": "ESCCAP GL3: Control of Ectoparasites in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl3/"
+        }
+      ]
+    },
+    {
+      "id": "dog-ticks-daily-inspection",
+      "species": "dog",
+      "parasite": {
+        "type": "ticks",
+        "en": "Ixodid ticks — manual checks (babesiosis prevention)",
+        "ru": "Иксодовые клещи — осмотры (профилактика пироплазмоза)"
+      },
+      "life_stage": "all",
+      "category": "seasonal",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "after-every-walk",
+        "interval_note": {
+          "en": "Hands-on tick check after every walk during the season, with prompt removal of any attached tick; complements, never replaces, acaricidal protection.",
+          "ru": "Ручной осмотр после каждой прогулки в сезон с немедленным снятием присосавшихся клещей; дополняет, но никогда не заменяет акарицидную защиту."
+        }
+      },
+      "seasonality": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "en": "Whole tick season; most critical during the May and August–September activity peaks.",
+        "ru": "Весь клещевой сезон; особенно критично в пики активности — май и август–сентябрь."
+      },
+      "russia_notes": {
+        "en": "Canine babesiosis (piroplasmosis) is among the most common seasonal canine diseases in central Russia, with Dermacentor ticks abundant in city parks and courtyard lawns; clinics see admission waves exactly on the May and late-summer peaks, and early removal plus early testing after symptoms saves lives.",
+        "ru": "Пироплазмоз — одна из самых частых сезонных болезней собак в средней полосе; клещи Dermacentor обычны в городских парках и на дворовых газонах. Клиники видят волны поступлений точно в майский и позднелетний пики; раннее снятие клеща и ранняя диагностика при симптомах спасают жизнь."
+      },
+      "why": {
+        "en": "Transmission of Babesia from an attached tick usually takes one to two days, so finding and removing ticks within hours of the walk sharply reduces infection risk even when a tick has bitten through the acaricide barrier.",
+        "ru": "Передача бабезий от присосавшегося клеща обычно занимает одни–двое суток, поэтому найденный и снятый в первые часы после прогулки клещ резко снижает риск заражения, даже если он прокусил акарицидный барьер."
+      },
+      "notes": {
+        "en": "Check ears, muzzle, armpits, groin, between toes and under the collar — the favourite attachment sites. Remove with a tick hook or fine tweezers by steady traction without oil or alcohol. Fever, lethargy, dark urine within two weeks after a bite is an emergency visit, not a wait-and-see situation.",
+        "ru": "Осматривают уши, морду, подмышки, пах, межпальцевые промежутки и место под ошейником — излюбленные точки присасывания. Снимают выкручивателем или тонким пинцетом плавной тягой, без масла и спирта. Температура, вялость, тёмная моча в течение двух недель после укуса — повод для экстренного визита, а не наблюдения."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL5: Control of Vector-Borne Diseases in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl5/"
+        },
+        {
+          "title": "CAPC Guidelines: Ticks",
+          "url": "https://capcvet.org/guidelines/ticks/"
+        }
+      ]
+    },
+    {
+      "id": "dog-heartworm-endemic-south",
+      "species": "dog",
+      "parasite": {
+        "type": "heartworm",
+        "en": "Heartworm (Dirofilaria immitis, D. repens)",
+        "ru": "Дирофиляриоз (Dirofilaria immitis, D. repens)"
+      },
+      "life_stage": "all",
+      "category": "seasonal",
+      "first_treatment_age_weeks": 8,
+      "schedule": {
+        "interval": "season-long-monthly",
+        "interval_note": {
+          "en": "Monthly through the mosquito season: first dose within one month of season start, last dose one month after the season ends.",
+          "ru": "Ежемесячно весь сезон комаров: первая обработка в течение месяца от начала сезона, последняя — через месяц после его окончания."
+        }
+      },
+      "seasonality": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "en": "Mosquito season in southern Russia, roughly April–October.",
+        "ru": "Сезон комаров на юге России, ориентировочно апрель–октябрь."
+      },
+      "russia_notes": {
+        "en": "Dirofilariasis is endemic in Krasnodar Krai and the Rostov, Astrakhan and Volgograd oblasts, with cases reported progressively further north; both D. immitis (heart form) and D. repens (subcutaneous form, the main zoonotic one in Russia) circulate, so prevention in these regions is a baseline, not an option.",
+        "ru": "Дирофиляриоз эндемичен для Краснодарского края, Ростовской, Астраханской и Волгоградской областей, случаи регистрируются всё севернее; циркулируют и D. immitis (сердечная форма), и D. repens (подкожная, основная зоонозная в РФ), поэтому профилактика в этих регионах — базовая мера, а не опция."
+      },
+      "why": {
+        "en": "Monthly preventives kill larval stages acquired from mosquito bites during the previous month before they mature into adult worms, whose treatment is long, risky and far harder than prevention.",
+        "ru": "Ежемесячные средства уничтожают личиночные стадии, полученные с укусами комаров за прошедший месяц, до их превращения во взрослых гельминтов, лечение которых долгое, рискованное и несравнимо тяжелее профилактики."
+      },
+      "notes": {
+        "en": "Dogs older than about 6–7 months that start prevention for the first time are tested for existing infection beforehand — giving preventives to an infected dog can be dangerous. In practice a macrocyclic-lactone-class preventive is often combined into the same visit rhythm as flea/tick renewal to keep one calendar.",
+        "ru": "Собак старше 6–7 месяцев, начинающих профилактику впервые, предварительно тестируют на уже имеющуюся инвазию — профилактические средства заражённой собаке могут навредить. На практике профилактику (класс макроциклических лактонов) совмещают в один календарь с обновлением защиты от блох и клещей."
+      },
+      "sources": [
+        {
+          "title": "American Heartworm Society Guidelines",
+          "url": "https://www.heartwormsociety.org/veterinary-resources/american-heartworm-society-guidelines"
+        },
+        {
+          "title": "CAPC Guidelines: Heartworm",
+          "url": "https://capcvet.org/guidelines/heartworm/"
+        },
+        {
+          "title": "ESCCAP GL5: Control of Vector-Borne Diseases in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl5/"
+        }
+      ]
+    },
+    {
+      "id": "dog-heartworm-travel",
+      "species": "dog",
+      "parasite": {
+        "type": "heartworm",
+        "en": "Heartworm (travel to endemic regions)",
+        "ru": "Дирофиляриоз (поездки в эндемичные регионы)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "monthly-during-stay",
+        "interval_note": {
+          "en": "Start within a month of arrival in the endemic region (or just before travel), repeat monthly during the stay, and give the final dose one month after returning home.",
+          "ru": "Начать в течение месяца после приезда в эндемичный регион (или непосредственно перед поездкой), повторять ежемесячно всё время пребывания и дать финальную обработку через месяц после возвращения."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "The typical Russian scenario is a summer holiday with the dog at the Black Sea or Azov coast, or a dacha season in the lower Volga region — a month in an endemic area during mosquito season is real exposure, and Moscow clinics do diagnose dirofilariasis in dogs that have never lived in the south.",
+        "ru": "Типичный российский сценарий — летний отпуск с собакой на Чёрном или Азовском море либо дачный сезон в Нижнем Поволжье: месяц в эндемичной зоне в сезон комаров — это реальный риск, и московские клиники диагностируют дирофиляриоз у собак, никогда не живших на юге."
+      },
+      "why": {
+        "en": "A short stay in an endemic region during mosquito season is enough for infection, and the post-return dose matters because larvae acquired in the final days of the trip are still developing.",
+        "ru": "Короткого пребывания в эндемичном регионе в сезон комаров достаточно для заражения, а обработка после возвращения важна потому, что личинки, полученные в последние дни поездки, ещё продолжают развиваться."
+      },
+      "notes": {
+        "en": "Tell the veterinarian about southern trips at the annual check-up even months later: the subcutaneous form (D. repens) often shows itself only as a migrating lump long after the holiday. For repeated or long southern stays the veterinarian may advise testing the next season, since no preventive scheme is absolute.",
+        "ru": "О южных поездках стоит сообщать врачу на ежегодном осмотре даже спустя месяцы: подкожная форма (D. repens) часто проявляется лишь мигрирующим уплотнением задолго после отпуска. При повторных или длительных выездах на юг врач может рекомендовать тест в следующем сезоне — абсолютных схем профилактики нет."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL5: Control of Vector-Borne Diseases in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl5/"
+        },
+        {
+          "title": "American Heartworm Society Guidelines",
+          "url": "https://www.heartwormsociety.org/veterinary-resources/american-heartworm-society-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "dog-lungworm-risk",
+      "species": "dog",
+      "parasite": {
+        "type": "lungworm",
+        "en": "Lungworm (Angiostrongylus vasorum and related)",
+        "ru": "Лёгочные гельминты (Angiostrongylus vasorum и родственные)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Monthly preventive treatment (macrocyclic lactone class) for dogs that eat slugs, snails, frogs or grass in areas where lungworm circulates; elsewhere — testing when suggestive signs appear.",
+          "ru": "Ежемесячная профилактика (класс макроциклических лактонов) собакам, поедающим слизней, улиток, лягушек или траву в местах циркуляции лёгочных гельминтов; вне таких зон — диагностика при настораживающих признаках."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "The distribution of Angiostrongylus vasorum in Russia is patchy and poorly mapped compared with Western Europe, so the practical trigger is behaviour, not geography: a dog that regularly swallows slugs and snails at the dacha deserves a lungworm conversation with its veterinarian.",
+        "ru": "Распространение Angiostrongylus vasorum в России очаговое и картировано хуже, чем в Западной Европе, поэтому практический триггер — поведение, а не география: собака, регулярно глотающая слизней и улиток на даче, — повод обсудить лёгочных гельминтов с врачом."
+      },
+      "why": {
+        "en": "Lungworm larvae live in slugs and snails, and infection can progress to coughing, exercise intolerance and life-threatening bleeding disorders before owners connect it to garden habits.",
+        "ru": "Личинки лёгочных гельминтов живут в слизнях и улитках, и инвазия может дойти до кашля, непереносимости нагрузок и опасных нарушений свёртывания раньше, чем владелец свяжет это с огородными привычками собаки."
+      },
+      "notes": {
+        "en": "Standard quarterly dewormers do not necessarily cover lungworm, which is why the risk-based monthly scheme is a separate decision. Unexplained cough, tiring on walks or prolonged bleeding from small wounds in a slug-eating dog justifies specific faecal (Baermann) testing before any treatment.",
+        "ru": "Стандартные квартальные антигельминтики не обязательно действуют на лёгочных гельминтов, поэтому ежемесячная схема по риску — отдельное решение. Непонятный кашель, утомляемость на прогулках или длительное кровотечение из мелких ран у собаки-«улиткоеда» — повод для специфического анализа кала (метод Бермана) до всякого лечения."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "Merck Veterinary Manual: Lungworm Infection in Dogs",
+          "url": "https://www.merckvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/lungworm-infection-in-dogs"
+        }
+      ]
+    },
+    {
+      "id": "cat-helminths-kitten",
+      "species": "cat",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (roundworms)",
+        "ru": "Кишечные гельминты (круглые черви)"
+      },
+      "life_stage": "kitten",
+      "category": "routine",
+      "first_treatment_age_weeks": 3,
+      "schedule": {
+        "interval": "every-2-weeks",
+        "interval_note": {
+          "en": "Start at 3 weeks of age, repeat every 2 weeks until about 9 weeks (2 weeks past weaning), then monthly until 6 months.",
+          "ru": "Начать с 3-недельного возраста, повторять каждые 2 недели примерно до 9 недель (2 недели после отъёма), затем ежемесячно до 6 месяцев."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Kittens in Russia are commonly rehomed at 1.5–2 months from private litters with no treatment history, so the new owner's first veterinary visit routinely starts the schedule from zero and times the first vaccination 10–14 days after a deworming dose.",
+        "ru": "Котят в России часто отдают в 1,5–2 месяца из домашних помётов без истории обработок, поэтому первый визит нового владельца к врачу обычно начинает схему с нуля, а первую прививку ставят через 10–14 дней после дегельминтизации."
+      },
+      "why": {
+        "en": "Kittens are not infected with roundworms before birth but acquire them through the queen's milk from the first days, so treatment starts slightly later than in puppies yet must still outpace egg shedding.",
+        "ru": "Котята не заражаются круглыми червями внутриутробно, но получают их с молоком кошки с первых дней, поэтому обработку начинают чуть позже, чем у щенков, но всё равно раньше начала выделения яиц."
+      },
+      "notes": {
+        "en": "The nursing queen is treated together with the litter — she is the reinfection source. Roundworm larvae from kittens are zoonotic, so households with children keep to the schedule strictly and wash hands after the litter tray.",
+        "ru": "Кормящую кошку обрабатывают вместе с помётом — она источник перезаражения. Личинки аскарид от котят зоонозны, поэтому в семьях с детьми схему соблюдают строго и моют руки после лотка."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Ascarid",
+          "url": "https://capcvet.org/guidelines/ascarid/"
+        }
+      ]
+    },
+    {
+      "id": "cat-helminths-adult-outdoor",
+      "species": "cat",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (roundworms and tapeworms)",
+        "ru": "Кишечные гельминты (круглые и ленточные черви)"
+      },
+      "life_stage": "adult",
+      "category": "routine",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "quarterly",
+        "interval_note": {
+          "en": "At least 4 treatments per year (every 3 months) for cats with outdoor access; raise to monthly for active hunters.",
+          "ru": "Не реже 4 обработок в год (раз в 3 месяца) для кошек с доступом на улицу; активным охотницам частоту повышают до ежемесячной."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "The classic Russian pattern is a city flat in winter and free roaming at the dacha all summer: such cats are treated on the outdoor schedule at least through the dacha season, because summer hunting fully resets whatever the indoor winter risk profile was.",
+        "ru": "Классический российский сценарий — квартира зимой и свободный выгул на даче всё лето: таких кошек обрабатывают по «уличной» схеме как минимум весь дачный сезон, потому что летняя охота полностью обнуляет зимний «домашний» профиль риска."
+      },
+      "why": {
+        "en": "Outdoor cats swallow worm eggs from soil and infected prey, and hunting adds tapeworm species whose intermediate hosts are rodents, so their reinfection pace outstrips an occasional treatment.",
+        "ru": "Уличные кошки заглатывают яйца гельминтов с почвой и заражённой добычей, а охота добавляет виды ленточных червей, чьи промежуточные хозяева — грызуны, поэтому темп их перезаражения обгоняет эпизодические обработки."
+      },
+      "notes": {
+        "en": "The product must cover both roundworms and tapeworms for a hunting cat — a roundworm-only scheme leaves half the problem untreated. Regular faecal testing can substitute calendar dosing by agreement with the veterinarian, though sampling an outdoor cat's faeces is often impractical.",
+        "ru": "Препарат для охотящейся кошки должен действовать и на круглых, и на ленточных червей — схема только от круглых оставляет половину проблемы. По договорённости с врачом календарные обработки можно заменить регулярными анализами кала, хотя собрать кал у гуляющей кошки часто нереально."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Cestodes (tapeworms)",
+          "url": "https://capcvet.org/guidelines/cestodes/"
+        }
+      ]
+    },
+    {
+      "id": "cat-helminths-indoor",
+      "species": "cat",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (indoor-only cats)",
+        "ru": "Кишечные гельминты (домашние кошки без выгула)"
+      },
+      "life_stage": "adult",
+      "category": "routine",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "every-6-months",
+        "interval_note": {
+          "en": "1–2 treatments per year for strictly indoor cats, or faecal testing at the same rhythm; frequency rises immediately if raw feeding, fleas or a new animal appear.",
+          "ru": "1–2 обработки в год для строго домашних кошек либо анализы кала в том же ритме; частота сразу растёт при сыром рационе, блохах или появлении нового животного."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "For Russian apartment cats the realistic worm routes are raw meat and fish from the market, worm eggs carried in on shoes, and basement fleas transmitting tapeworms, so 'never goes outside' reduces the frequency but is not an argument for zero prevention.",
+        "ru": "Для российских квартирных кошек реальные пути заражения — сырое мясо и рыба с рынка, яйца гельминтов на обуви и подвальные блохи, передающие огуречного цепня, поэтому «она не выходит на улицу» снижает частоту обработок, но не отменяет профилактику совсем."
+      },
+      "why": {
+        "en": "Even a strictly indoor cat meets worm eggs on the owner's shoes, in raw food and via fleas, so a reduced but regular schedule keeps this low risk actually low.",
+        "ru": "Даже строго домашняя кошка встречается с яйцами гельминтов на обуви владельца, в сыром корме и через блох, поэтому редкая, но регулярная схема удерживает этот низкий риск действительно низким."
+      },
+      "notes": {
+        "en": "Deworming 10–14 days before the annual vaccination visit conveniently covers one of the two yearly treatments. If the cat catches even an occasional housefly-hunting habit on the balcony or starts receiving raw diets, the veterinarian usually moves it to the quarterly schedule.",
+        "ru": "Дегельминтизация за 10–14 дней до ежегодной вакцинации удобно закрывает одну из двух годовых обработок. Если кошка начинает охотиться хотя бы на насекомых на балконе или переходит на сырой рацион, врач обычно переводит её на квартальную схему."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Ascarid",
+          "url": "https://capcvet.org/guidelines/ascarid/"
+        }
+      ]
+    },
+    {
+      "id": "cat-helminths-hunter",
+      "species": "cat",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (actively hunting cats)",
+        "ru": "Кишечные гельминты (активно охотящиеся кошки)"
+      },
+      "life_stage": "adult",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Monthly treatment covering both roundworms and tapeworms for cats that regularly catch rodents or birds.",
+          "ru": "Ежемесячная обработка, действующая и на круглых, и на ленточных червей, для кошек, регулярно ловящих грызунов или птиц."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "In Russia this schedule usually applies seasonally: the same flat-dwelling cat becomes an intensive mouser for the dacha months, so many owners run the monthly scheme from May to September and return to the reduced indoor rhythm in winter.",
+        "ru": "В России эта схема обычно применяется сезонно: та же квартирная кошка на дачные месяцы превращается в активного мышелова, поэтому многие владельцы держат ежемесячный ритм с мая по сентябрь, а зимой возвращаются к редкой «домашней» схеме."
+      },
+      "why": {
+        "en": "Every caught rodent is a potential dose of tapeworm and roundworm larvae, so a hunting cat reinfects itself within weeks of any treatment and only a monthly rhythm keeps pace.",
+        "ru": "Каждый пойманный грызун — потенциальная порция личинок ленточных и круглых червей, поэтому охотящаяся кошка перезаражается уже через несколько недель после обработки, и только ежемесячный ритм успевает за этим."
+      },
+      "notes": {
+        "en": "The monthly interval mirrors the international recommendation for cats consuming prey. Hunting cats are simultaneously prime candidates for flea prevention, since fleas transmit Dipylidium tapeworm — treating worms while ignoring fleas leaves a reinfection loop open.",
+        "ru": "Ежемесячный интервал повторяет международную рекомендацию для кошек, поедающих добычу. Охотницы одновременно первые кандидаты на защиту от блох: блохи передают огуречного цепня, и обработка от глистов при игнорировании блох оставляет цикл перезаражения открытым."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Cestodes (tapeworms)",
+          "url": "https://capcvet.org/guidelines/cestodes/"
+        }
+      ]
+    },
+    {
+      "id": "cat-helminths-before-vaccination",
+      "species": "cat",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (pre-vaccination deworming)",
+        "ru": "Кишечные гельминты (дегельминтизация перед вакцинацией)"
+      },
+      "life_stage": "all",
+      "category": "routine",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "before-vaccination",
+        "interval_note": {
+          "en": "A single treatment 10–14 days before each vaccination visit, unless a recent routine treatment already falls in that window.",
+          "ru": "Однократная обработка за 10–14 дней до каждого визита на вакцинацию, если в это окно не попадает недавняя плановая обработка."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "As with dogs, the 10–14-day pre-vaccination deworming is standard Russian clinic practice for cats; for indoor cats on the twice-yearly scheme it is convenient to anchor one of the treatments to the annual vaccination date.",
+        "ru": "Как и у собак, дегельминтизация за 10–14 дней до прививки — стандарт российской клинической практики для кошек; домашним кошкам на схеме дважды в год удобно привязывать одну из обработок к дате ежегодной вакцинации."
+      },
+      "why": {
+        "en": "A worm-burdened cat mounts a weaker immune response to vaccination, so clearing parasites beforehand protects the value of the vaccine itself rather than being a formality.",
+        "ru": "Кошка с глистной инвазией слабее отвечает на вакцинацию, поэтому предварительная обработка защищает сам смысл прививки, а не является формальностью."
+      },
+      "notes": {
+        "en": "If segments or worms are visible after treatment, the dose is repeated in about 10 days and vaccination is postponed until faeces are clean — the veterinarian decides. Keep the treatment date recorded: clinics ask for it before vaccinating, especially for kittens on their first series.",
+        "ru": "Если после обработки видны членики или гельминты, обработку повторяют примерно через 10 дней, а прививку откладывают до чистого кала — решает врач. Дату обработки фиксируйте: клиники спрашивают её перед вакцинацией, особенно у котят на первой серии."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "WSAVA Vaccination Guidelines",
+          "url": "https://wsava.org/global-guidelines/vaccination-guidelines/"
+        }
+      ]
+    },
+    {
+      "id": "cat-helminths-pregnant",
+      "species": "cat",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (breeding queens)",
+        "ru": "Кишечные гельминты (племенные кошки)"
+      },
+      "life_stage": "pregnant",
+      "category": "routine",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "per-vet-protocol",
+        "interval_note": {
+          "en": "Treat before mating; during pregnancy and lactation only with products licensed for pregnant queens, on the veterinarian's protocol, then together with the kittens from their 3rd week.",
+          "ru": "Обработка до вязки; при беременности и лактации — только препаратами, разрешёнными беременным кошкам, по протоколу врача, далее одновременно с котятами с их 3-й недели."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Many Russian breeders treat only before mating and skip the lactation-period treatments, yet in cats the milk route is the main channel of roundworm transmission to kittens, so the queen's schedule during nursing matters more than any prenatal step.",
+        "ru": "Многие российские заводчики ограничиваются обработкой до вязки и пропускают обработки в период лактации, хотя у кошек именно молочный путь — основной канал передачи аскарид котятам, и схема кормящей кошки важнее любых добеременных мер."
+      },
+      "why": {
+        "en": "Toxocara cati passes to kittens through the queen's milk rather than the placenta, so treating the queen around birth and during nursing directly reduces how infected the litter becomes.",
+        "ru": "Toxocara cati передаётся котятам с молоком кошки, а не через плаценту, поэтому обработка кошки около родов и во время вскармливания напрямую снижает заражённость помёта."
+      },
+      "notes": {
+        "en": "Product choice in pregnancy is strictly the veterinarian's call, since several anthelmintic classes are not licensed for pregnant or nursing queens. Treating the queen simultaneously with each kitten treatment keeps the household cycle broken instead of ping-ponging infection between mother and litter.",
+        "ru": "Выбор препарата при беременности — строго решение врача: ряд классов антигельминтиков не разрешён беременным и кормящим кошкам. Одновременная обработка кошки при каждой обработке котят разрывает цикл в доме, не позволяя инвазии ходить туда-обратно между матерью и помётом."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Ascarid",
+          "url": "https://capcvet.org/guidelines/ascarid/"
+        }
+      ]
+    },
+    {
+      "id": "cat-fleas-kitten-start",
+      "species": "cat",
+      "parasite": {
+        "type": "fleas",
+        "en": "Fleas (first treatments for kittens)",
+        "ru": "Блохи (первые обработки котят)"
+      },
+      "life_stage": "kitten",
+      "category": "routine",
+      "first_treatment_age_weeks": 8,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Most flea products are licensed from about 8 weeks of age and a minimum weight; younger kittens are managed with a flea comb plus treating the queen and the environment.",
+          "ru": "Большинство средств от блох разрешены примерно с 8 недель и минимального веса; котят младше ведут вычёсыванием гребнем плюс обработкой кошки-матери и помещения."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Kittens from Russian courtyards, dachas and rescue situations very often arrive already flea-ridden; the safe sequence is a veterinary check first, because heavy flea anaemia in a small kitten is a medical problem, not a cosmetic one.",
+        "ru": "Котята с российских дворов, дач и «спасённые» очень часто приезжают уже с блохами; правильная последовательность — сначала осмотр врача, потому что выраженная блошиная анемия у маленького котёнка — медицинская проблема, а не косметическая."
+      },
+      "why": {
+        "en": "Fleas on a small kitten can cause significant blood loss and transmit tapeworm larvae when swallowed during grooming, so infestation control cannot wait until the kitten is older.",
+        "ru": "Блохи у маленького котёнка могут вызвать значимую кровопотерю и передают личинок огуречного цепня при заглатывании во время вылизывания, поэтому борьбу с инвазией нельзя откладывать до подрастания."
+      },
+      "notes": {
+        "en": "Never use dog-labelled spot-on products on kittens: the permethrin class, common in dog products, is highly toxic to cats. If fleas were found, plan a tapeworm-effective deworming a few weeks later — swallowed fleas seed Dipylidium infection. Exception confirmed by BioVet veterinarians: fipronil spray (Frontline Spray) is licensed from 2 days of age for both kittens and puppies — use only as agreed with a veterinarian.",
+        "ru": "Никогда не наносите котятам капли с маркировкой «для собак»: класс перметрина, обычный в собачьих средствах, высокотоксичен для кошек. Если блохи были, через несколько недель планируйте обработку, действующую на ленточных червей: проглоченные блохи заражают огуречным цепнем. Исключение, подтверждённое врачами БиоВет: спрей с фипронилом (Фронтлайн спрей) разрешён котятам и щенкам уже с 2-дневного возраста — применять только по согласованию с ветеринарным врачом."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL3: Control of Ectoparasites in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl3/"
+        },
+        {
+          "title": "CAPC Guidelines: Fleas",
+          "url": "https://capcvet.org/guidelines/fleas/"
+        },
+        {
+          "title": "VCA Animal Hospitals: Flea Control in Cats",
+          "url": "https://vcahospitals.com/know-your-pet/flea-control-in-cats"
+        }
+      ]
+    },
+    {
+      "id": "cat-fleas-season",
+      "species": "cat",
+      "parasite": {
+        "type": "fleas",
+        "en": "Fleas (seasonal protection, cats with outdoor access)",
+        "ru": "Блохи (сезонная защита, кошки с выгулом)"
+      },
+      "life_stage": "all",
+      "category": "seasonal",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "season-long-monthly",
+        "interval_note": {
+          "en": "Continuous protection through the warm season, renewed at the product-class interval (typically monthly), for cats that go outside or to the dacha.",
+          "ru": "Непрерывная защита весь тёплый сезон с обновлением по интервалу класса средства (обычно ежемесячно) для кошек, гуляющих на улице или выезжающих на дачу."
+        }
+      },
+      "seasonality": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "en": "Central Russia warm season, roughly April–October; longer in southern regions.",
+        "ru": "Тёплый сезон средней полосы, ориентировочно апрель–октябрь; в южных регионах дольше."
+      },
+      "russia_notes": {
+        "en": "The dacha trip is the main seasonal flea event for Russian cats: one summer outdoors reliably brings fleas back to the flat in autumn, so protection should start before departure and continue at least a month after returning to the city.",
+        "ru": "Выезд на дачу — главное сезонное «блошиное» событие для российских кошек: одно лето на улице надёжно привозит блох в квартиру осенью, поэтому защиту начинают до отъезда и продолжают минимум месяц после возвращения в город."
+      },
+      "why": {
+        "en": "Flea protection through the season prevents not only itching but also flea allergy dermatitis, tapeworm transmission and the autumn scenario where the home itself becomes a breeding reservoir.",
+        "ru": "Защита от блох весь сезон предотвращает не только зуд, но и блошиный аллергодерматит, передачу огуречного цепня и осенний сценарий, когда рассадником становится сама квартира."
+      },
+      "notes": {
+        "en": "Cat and dog products are not interchangeable — permethrin-class dog products are life-threatening to cats. If one animal in the household is treated, all cats and dogs sharing the home need simultaneous coverage, otherwise untreated animals keep the flea life cycle running.",
+        "ru": "Кошачьи и собачьи средства не взаимозаменяемы — собачьи препараты класса перметрина смертельно опасны кошкам. Если обрабатывают одно животное, одновременная защита нужна всем кошкам и собакам в доме, иначе необработанные поддерживают жизненный цикл блох."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL3: Control of Ectoparasites in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl3/"
+        },
+        {
+          "title": "CAPC Guidelines: Fleas",
+          "url": "https://capcvet.org/guidelines/fleas/"
+        }
+      ]
+    },
+    {
+      "id": "cat-fleas-yearround",
+      "species": "cat",
+      "parasite": {
+        "type": "fleas",
+        "en": "Fleas (year-round protection)",
+        "ru": "Блохи (круглогодичная защита)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Year-round renewal at the product-class interval for cats in homes with a flea history, basement-connected apartment blocks, or multi-animal households.",
+          "ru": "Круглогодичное обновление по интервалу класса средства для кошек в домах с «блошиной» историей, в квартирах домов с заселёнными подвалами и в многоживотных семьях."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Heated basements of Russian apartment blocks host flea populations all winter, and fleas travel to flats on other pets, shoes and even through ventilation gaps on lower floors, so an indoor cat in such a building faces a genuinely year-round risk that no outdoor season defines.",
+        "ru": "Отапливаемые подвалы российских многоэтажек содержат блошиные популяции всю зиму; блохи попадают в квартиры на других животных, обуви и через щели вентиляции на нижних этажах, поэтому домашняя кошка в таком доме несёт действительно круглогодичный риск, не зависящий от уличного сезона."
+      },
+      "why": {
+        "en": "Once fleas establish indoors their cycle continues regardless of winter, and eliminating an established home infestation takes months, so continuous prevention is far cheaper than eradication.",
+        "ru": "Заселившись в квартире, блохи размножаются независимо от зимы, а выведение состоявшейся домашней инвазии занимает месяцы, поэтому постоянная профилактика заметно дешевле борьбы."
+      },
+      "notes": {
+        "en": "International guidance defaults to year-round flea control for exactly this reason. If an infestation already happened, expect about three months of combined animal-plus-environment measures before the last larvae emerge — protection should not be dropped when adult fleas disappear.",
+        "ru": "Международные рекомендации по умолчанию предлагают круглогодичный контроль блох именно поэтому. Если инвазия уже случилась, рассчитывайте примерно на три месяца сочетанной обработки животных и помещения, пока не выйдут последние личинки, — защиту не бросают, когда взрослые блохи исчезли."
+      },
+      "sources": [
+        {
+          "title": "CAPC Guidelines: Fleas",
+          "url": "https://capcvet.org/guidelines/fleas/"
+        },
+        {
+          "title": "ESCCAP GL3: Control of Ectoparasites in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl3/"
+        }
+      ]
+    },
+    {
+      "id": "cat-ear-mites-contact",
+      "species": "cat",
+      "parasite": {
+        "type": "ear-mites",
+        "en": "Ear mites (Otodectes cynotis)",
+        "ru": "Ушной клещ (Otodectes cynotis)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Regular ear checks for all cats; monthly acaricidal prevention (many modern flea products also cover ear mites) for cats with outdoor access or contact with new/shelter animals.",
+          "ru": "Регулярные осмотры ушей всем кошкам; ежемесячная акарицидная профилактика (многие современные средства от блох действуют и на ушного клеща) кошкам с выгулом или контактами с новыми/приютскими животными."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "In Russia ear mites are most often brought home with a new kitten from a courtyard litter, a market or an overcrowded shelter, so the practical rule is to examine and quarantine every newcomer before it meets resident cats.",
+        "ru": "В России ушного клеща чаще всего приносят домой с новым котёнком из дворового помёта, с рынка или из переполненного приюта, поэтому практическое правило — осмотр и карантин каждого новичка до знакомства с домашними кошками."
+      },
+      "why": {
+        "en": "Ear mites spread by direct contact extremely easily, especially to kittens, and untreated infestations lead to painful otitis and secondary bacterial infection of the ear canal.",
+        "ru": "Ушной клещ крайне легко передаётся при прямом контакте, особенно котятам, а нелеченая инвазия ведёт к болезненному отиту и вторичной бактериальной инфекции слухового прохода."
+      },
+      "notes": {
+        "en": "Dark coffee-ground ear discharge with head shaking is the classic sign and warrants microscopy, not blind drops. When mites are confirmed, all cats, dogs and ferrets in the household are treated simultaneously, and the course must span the roughly three-week mite life cycle as prescribed by the veterinarian.",
+        "ru": "Тёмный «кофейный» налёт в ушах с тряской головой — классический признак и повод для микроскопии, а не капель вслепую. При подтверждении клеща одновременно обрабатывают всех кошек, собак и хорьков в доме, а курс должен перекрывать примерно трёхнедельный цикл развития клеща по назначению врача."
+      },
+      "sources": [
+        {
+          "title": "VCA Animal Hospitals: Ear Mites in Cats and Dogs",
+          "url": "https://vcahospitals.com/know-your-pet/ear-mites-otodectes-in-cats-and-dogs"
+        },
+        {
+          "title": "ESCCAP GL3: Control of Ectoparasites in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl3/"
+        }
+      ]
+    },
+    {
+      "id": "cat-heartworm-endemic",
+      "species": "cat",
+      "parasite": {
+        "type": "heartworm",
+        "en": "Heartworm in cats (Dirofilaria)",
+        "ru": "Дирофиляриоз у кошек (Dirofilaria)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "season-long-monthly",
+        "interval_note": {
+          "en": "Monthly during the mosquito season for cats living in endemic southern regions, including indoor-only cats; start within a month of season start, finish one month after it ends.",
+          "ru": "Ежемесячно в сезон комаров кошкам, живущим в эндемичных южных регионах, включая полностью домашних; начать в течение месяца от старта сезона, закончить через месяц после его конца."
+        }
+      },
+      "seasonality": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "en": "Mosquito season in southern Russia, roughly April–October.",
+        "ru": "Сезон комаров на юге России, ориентировочно апрель–октябрь."
+      },
+      "russia_notes": {
+        "en": "In endemic areas of southern Russia (Krasnodar Krai, Rostov, Astrakhan, Volgograd oblasts) cats are infected by the same mosquitoes as dogs; mosquitoes readily enter flats, so 'indoor-only' does not exempt a cat living in an endemic city from prevention.",
+        "ru": "В эндемичных зонах юга России (Краснодарский край, Ростовская, Астраханская, Волгоградская области) кошек заражают те же комары, что и собак; комары свободно залетают в квартиры, поэтому «не выходит из дома» не освобождает кошку в эндемичном городе от профилактики."
+      },
+      "why": {
+        "en": "Feline heartworm disease is hard to diagnose, has no safe adult-worm treatment, and even a single worm can cause sudden severe respiratory disease, which makes prevention the only reliable strategy in endemic regions.",
+        "ru": "Дирофиляриоз кошек трудно диагностируется, безопасного лечения взрослых гельминтов у кошек нет, а даже единственный гельминт может вызвать внезапное тяжёлое поражение дыхания — поэтому профилактика остаётся единственной надёжной стратегией в эндемичных регионах."
+      },
+      "notes": {
+        "en": "Cats are atypical hosts, so the classic dog blood tests are unreliable in them, and coughing 'asthmatic' cats in endemic regions deserve heartworm in the differential list. The preventive class and scheme are set by the veterinarian, usually aligned with flea-product renewal for a single calendar.",
+        "ru": "Кошка — нетипичный хозяин, классические «собачьи» анализы крови у неё ненадёжны, а кашляющих «астматичных» кошек в эндемичных регионах стоит проверять и на дирофиляриоз. Класс средства и схему определяет врач, обычно совмещая с обновлением защиты от блох в единый календарь."
+      },
+      "sources": [
+        {
+          "title": "American Heartworm Society Feline Guidelines",
+          "url": "https://www.heartwormsociety.org/veterinary-resources/american-heartworm-society-guidelines"
+        },
+        {
+          "title": "CAPC Guidelines: Heartworm",
+          "url": "https://capcvet.org/guidelines/heartworm/"
+        },
+        {
+          "title": "Merck Veterinary Manual: Heartworm Disease in Dogs, Cats, and Ferrets",
+          "url": "https://www.merckvetmanual.com/circulatory-system/heartworm-disease/heartworm-disease-in-dogs-cats-and-ferrets"
+        }
+      ]
+    },
+    {
+      "id": "cat-lungworm-hunter",
+      "species": "cat",
+      "parasite": {
+        "type": "lungworm",
+        "en": "Feline lungworm (Aelurostrongylus abstrusus)",
+        "ru": "Лёгочные гельминты кошек (Aelurostrongylus abstrusus)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "per-fecal-testing",
+        "interval_note": {
+          "en": "For hunting outdoor cats: periodic faecal testing (Baermann method) and/or a monthly preventive of the macrocyclic lactone class chosen by the veterinarian.",
+          "ru": "Охотящимся уличным кошкам: периодические анализы кала (метод Бермана) и/или ежемесячная профилактика средством класса макроциклических лактонов по выбору врача."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Dacha-season hunters are the typical Russian risk group: snails, slugs, rodents and birds caught over the summer are exactly the transmission chain of feline lungworm, so a chronic autumn cough in a summer hunter should not be written off as 'cat asthma' without testing.",
+        "ru": "Типичная российская группа риска — дачные охотницы: улитки, слизни, грызуны и птицы, пойманные за лето, — это и есть цепочка передачи лёгочных гельминтов, поэтому хронический осенний кашель у летней охотницы нельзя списывать на «астму кошек» без анализа."
+      },
+      "why": {
+        "en": "Cats acquire lungworm by eating snails, slugs and paratenic hosts such as rodents and birds, and chronic infection produces coughing and airway disease that mimics feline asthma and is often misdiagnosed.",
+        "ru": "Кошки заражаются лёгочными гельминтами, поедая улиток, слизней и резервуарных хозяев — грызунов и птиц; хроническая инвазия даёт кашель и поражение дыхательных путей, имитирующие астму кошек и часто ведущие к неверному диагнозу."
+      },
+      "notes": {
+        "en": "Standard quarterly dewormers do not necessarily act on lungworm, which is why the diagnosis-plus-targeted-prevention approach is separate from routine deworming. The Baermann faecal method needs a fresh sample over several days, so plan collection with the clinic in advance.",
+        "ru": "Стандартные квартальные антигельминтики не обязательно действуют на лёгочных гельминтов, поэтому подход «диагностика плюс адресная профилактика» существует отдельно от рутинной дегельминтизации. Метод Бермана требует свежих проб кала за несколько дней, сбор стоит заранее спланировать с клиникой."
+      },
+      "sources": [
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        },
+        {
+          "title": "CAPC Guidelines: Lungworm (Aelurostrongylus)",
+          "url": "https://capcvet.org/guidelines/aelurostrongylus-abstrusus/"
+        }
+      ]
+    },
+    {
+      "id": "rabbit-coccidia-young",
+      "species": "rabbit",
+      "parasite": {
+        "type": "coccidia",
+        "en": "Coccidia (Eimeria spp.)",
+        "ru": "Кокцидии (эймерии)"
+      },
+      "life_stage": "young",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "per-fecal-testing",
+        "interval_note": {
+          "en": "No blanket calendar: faecal testing of young rabbits after weaning, on arrival to a new home, and before mixing groups; treatment courses only when oocysts or signs are found, as prescribed.",
+          "ru": "Слепого календаря нет: анализы кала молодым кроликам после отъёма, при переезде в новый дом и перед объединением групп; курсы лечения — только при обнаружении ооцист или симптомов, по назначению."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Young rabbits from Russian bird markets and crowded farm holdings very often carry coccidia; a new-home faecal test in the first weeks is the cheapest insurance an owner can buy, since stress of the move is exactly what turns silent carriage into clinical disease.",
+        "ru": "Молодые кролики с российских птичьих рынков и из скученных хозяйств очень часто носят кокцидий; анализ кала в первые недели дома — самая дешёвая страховка, потому что именно стресс переезда превращает бессимптомное носительство в клиническую болезнь."
+      },
+      "why": {
+        "en": "Coccidiosis is a leading cause of diarrhoea and death in weaned rabbits, and stress or poor hygiene converts subclinical carriage into outbreaks, so risk periods need active surveillance.",
+        "ru": "Кокцидиоз — ведущая причина диареи и гибели отнятых крольчат, а стресс и плохая гигиена превращают скрытое носительство во вспышку, поэтому периоды риска требуют активного контроля."
+      },
+      "notes": {
+        "en": "Hygiene is the primary prevention: daily cleaning of trays and feeders prevents oocysts from maturing to the infective stage, which takes about two days outside the host. Drug prevention courses exist for high-risk groups but are the veterinarian's decision, not a fixed home calendar.",
+        "ru": "Главная профилактика — гигиена: ежедневная чистка лотков и кормушек не даёт ооцистам дозреть до заразной стадии, на что вне хозяина уходит около двух суток. Медикаментозные профилактические курсы для групп высокого риска существуют, но это решение врача, а не домашний календарь."
+      },
+      "sources": [
+        {
+          "title": "Merck Veterinary Manual: Coccidiosis (rabbits — parasitic diseases)",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/parasitic-diseases-of-rabbits"
+        }
+      ]
+    },
+    {
+      "id": "rabbit-helminths-indication",
+      "species": "rabbit",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms (pinworm Passalurus ambiguus and others)",
+        "ru": "Кишечные гельминты (острица Passalurus ambiguus и другие)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "per-fecal-testing",
+        "interval_note": {
+          "en": "No routine blanket deworming as in dogs and cats: faecal testing when worms are seen, on arrival, or yearly for garden-grazing rabbits; treat only confirmed infections.",
+          "ru": "Рутинной «слепой» дегельминтизации, как у собак и кошек, нет: анализ кала при обнаружении гельминтов, при появлении животного в доме или ежегодно кроликам, пасущимся в саду; лечат только подтверждённые инвазии."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Russian owners often copy the quarterly dog/cat deworming calendar onto rabbits, which guidance does not support: a pet rabbit fed hay and vegetables has a low worm risk, and unnecessary drugs stress the sensitive rabbit gut flora.",
+        "ru": "Российские владельцы часто переносят на кроликов квартальный «собачье-кошачий» календарь, чего рекомендации не поддерживают: у домашнего кролика на сене и овощах риск гельминтов низкий, а лишние препараты нагружают чувствительную микрофлору кроличьего кишечника."
+      },
+      "why": {
+        "en": "Rabbits have a genuinely different endoparasite spectrum from carnivores, dominated by the mostly harmless pinworm, so evidence-based practice is targeted testing and treatment rather than preventive calendars.",
+        "ru": "Спектр эндопаразитов у кроликов принципиально иной, чем у хищных, и в нём преобладает почти безвредная острица, поэтому доказательная практика — адресная диагностика и лечение, а не профилактические календари."
+      },
+      "notes": {
+        "en": "Grass cut from areas where dogs and foxes defecate can carry tapeworm eggs dangerous to rabbits, so forage sources matter more than pills. Any treatment products and courses are prescribed by an exotic-competent veterinarian — several dog/cat parasite products are toxic to rabbits.",
+        "ru": "Трава, накошенная там, где испражняются собаки и лисы, может нести опасные кролику яйца ленточных червей, поэтому источник зелени важнее таблеток. Препараты и курсы назначает врач, работающий с экзотами: часть собачье-кошачьих противопаразитарных средств кроликам токсична."
+      },
+      "sources": [
+        {
+          "title": "Merck Veterinary Manual: Parasitic Diseases of Rabbits",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/parasitic-diseases-of-rabbits"
+        }
+      ]
+    },
+    {
+      "id": "rabbit-fleas-contact",
+      "species": "rabbit",
+      "parasite": {
+        "type": "fleas",
+        "en": "Fleas (contact with dogs and cats)",
+        "ru": "Блохи (контакт с собаками и кошками)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Rabbit-safe flea prevention at the veterinarian's chosen interval only while the rabbit shares a home with flea-exposed cats/dogs or an active infestation is being cleared.",
+          "ru": "Безопасная для кроликов защита от блох с интервалом, назначенным врачом, только пока кролик живёт с гуляющими кошками/собаками или в доме выводят активную инвазию."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "The common Russian trigger is a dacha summer where the household cat brings fleas into a home that also keeps a rabbit; the safe plan treats the cat and the environment first and gives the rabbit only a product a veterinarian has confirmed as rabbit-safe.",
+        "ru": "Типичный российский сценарий — дачное лето, когда гуляющая кошка приносит блох в дом, где живёт и кролик; безопасный план — сначала обработать кошку и помещение, а кролику давать только средство, чью безопасность для кроликов подтвердил врач."
+      },
+      "why": {
+        "en": "Rabbits catch cat and dog fleas from housemates, suffer itching and anaemia when heavily infested, and in regions with myxomatosis fleas are also mechanical vectors of that fatal virus.",
+        "ru": "Кролики заражаются кошачьими и собачьими блохами от соседей по дому, страдают от зуда и анемии при сильной инвазии, а в зонах миксоматоза блохи ещё и механически переносят этот смертельный вирус."
+      },
+      "notes": {
+        "en": "Never apply fipronil-class products to rabbits — they are toxic to the species despite being routine for dogs and cats; permethrin-class products are equally unsuitable. Because so few products are rabbit-safe, this is a prescription decision, and controlling fleas on the predators in the household is the actual fix.",
+        "ru": "Средства класса фипронила кроликам противопоказаны — они токсичны для вида, хотя рутинны для собак и кошек; класс перметрина также непригоден. Безопасных для кроликов средств мало, поэтому это рецептурное решение, а настоящая мера — контроль блох у кошек и собак в доме."
+      },
+      "sources": [
+        {
+          "title": "Merck Veterinary Manual: Parasitic Diseases of Rabbits",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/parasitic-diseases-of-rabbits"
+        },
+        {
+          "title": "PDSA: Fleas in rabbits (pet health hub)",
+          "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/fleas-in-cats-dogs-and-rabbits"
+        }
+      ]
+    },
+    {
+      "id": "rabbit-flystrike-summer",
+      "species": "rabbit",
+      "parasite": {
+        "type": "fly-strike",
+        "en": "Fly strike (myiasis — blowfly larvae)",
+        "ru": "Миазы (личинки мясных мух, fly strike)"
+      },
+      "life_stage": "all",
+      "category": "seasonal",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "daily-checks",
+        "interval_note": {
+          "en": "Through warm months: check the rabbit's rear end and skin folds at least twice daily, keep the hutch and perineum clean and dry; any found maggots are a same-day veterinary emergency.",
+          "ru": "В тёплые месяцы: осматривать область под хвостом и кожные складки минимум дважды в день, держать клетку и промежность чистыми и сухими; найденные личинки — экстренный визит к врачу в тот же день."
+        }
+      },
+      "seasonality": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "en": "Warm season, roughly May–September; risk peaks in hot humid weeks.",
+        "ru": "Тёплый сезон, ориентировочно май–сентябрь; пик риска — жаркие влажные недели."
+      },
+      "russia_notes": {
+        "en": "The Russian risk scenario is the dacha: rabbits moved to outdoor hutches or garden pens for the summer meet blowflies exactly when heat, soft fruit feeding and looser stools coincide, and a soiled rear in July can progress to fly strike within a day.",
+        "ru": "Российский сценарий риска — дача: кроликов на лето переселяют в уличные клетки и вольеры, где мясные мухи встречаются с жарой, сочными кормами и размягчённым стулом; испачканный зад в июле может дойти до миаза за сутки."
+      },
+      "why": {
+        "en": "Blowflies lay eggs on soiled or damp fur, larvae hatch within hours and begin eating the rabbit's tissue, so fly strike kills quickly and prevention is entirely about daily hygiene surveillance.",
+        "ru": "Мясные мухи откладывают яйца на испачканную или влажную шерсть, личинки вылупляются за часы и начинают поедать ткани кролика, поэтому миаз убивает быстро, а профилактика целиком сводится к ежедневному гигиеническому контролю."
+      },
+      "notes": {
+        "en": "Overweight, long-haired, elderly and diarrhoea-prone rabbits cannot groom their rear and are the top-risk group; fixing diet to normalise droppings is genuine prevention. Fly screens on hutches and prompt removal of soiled bedding cut fly pressure; a repellent scheme, where needed, is chosen by the veterinarian.",
+        "ru": "Кролики с лишним весом, длинношёрстные, пожилые и склонные к диарее не могут вылизывать зад и составляют группу максимального риска; нормализация стула через рацион — это настоящая профилактика. Москитные сетки на клетках и быстрая уборка грязной подстилки снижают давление мух; репеллентную схему при необходимости подбирает врач."
+      },
+      "sources": [
+        {
+          "title": "PDSA: Flystrike in rabbits",
+          "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/flystrike-in-rabbits"
+        },
+        {
+          "title": "Merck Veterinary Manual: Parasitic Diseases of Rabbits",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/parasitic-diseases-of-rabbits"
+        }
+      ]
+    },
+    {
+      "id": "rabbit-ear-mites-checks",
+      "species": "rabbit",
+      "parasite": {
+        "type": "ear-mites",
+        "en": "Rabbit ear mite (Psoroptes cuniculi)",
+        "ru": "Ушной клещ кроликов (Psoroptes cuniculi)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Monthly ear inspection at home for all rabbits; treatment courses only for confirmed mites, prescribed by a veterinarian, treating all in-contact rabbits together.",
+          "ru": "Ежемесячный домашний осмотр ушей всем кроликам; курсы лечения — только при подтверждённом клеще, по назначению врача, с одновременной обработкой всех контактных кроликов."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Ear mites usually enter Russian homes with hay, bedding or a new rabbit from a market or farm holding, so inspecting a newcomer's ears and quarantining it for a couple of weeks protects the resident animals better than any routine medication.",
+        "ru": "Ушной клещ обычно попадает в российские дома с сеном, подстилкой или новым кроликом с рынка либо из хозяйства, поэтому осмотр ушей новичка и двухнедельный карантин защищают домашних животных лучше любых профилактических препаратов."
+      },
+      "why": {
+        "en": "Psoroptes mites cause intensely painful crusting otitis in rabbits, and early home detection of head shaking or ear crusts prevents the severe self-trauma and secondary infection of advanced disease.",
+        "ru": "Клещи Psoroptes вызывают у кроликов крайне болезненный корковый отит, и раннее домашнее выявление тряски головой или корочек в ушах предотвращает тяжёлые расчёсы и вторичную инфекцию запущенной болезни."
+      },
+      "notes": {
+        "en": "The crusts must never be peeled off — it is extremely painful and unnecessary, as they resolve during proper treatment. Courses must cover the roughly three-week mite cycle, the environment and cage furniture are cleaned, and product choice is strictly veterinary since many small-animal acaricides are unsafe for rabbits.",
+        "ru": "Корки в ушах нельзя отдирать — это крайне болезненно и не нужно: при правильном лечении они отходят сами. Курс должен перекрывать примерно трёхнедельный цикл клеща, клетку и инвентарь моют, а препарат выбирает только врач: многие акарициды мелких животных кроликам небезопасны."
+      },
+      "sources": [
+        {
+          "title": "Merck Veterinary Manual: Mite Infestation of Rabbits",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/parasitic-diseases-of-rabbits"
+        }
+      ]
+    },
+    {
+      "id": "ferret-helminths-routine",
+      "species": "ferret",
+      "parasite": {
+        "type": "helminths",
+        "en": "Intestinal worms",
+        "ru": "Кишечные гельминты"
+      },
+      "life_stage": "all",
+      "category": "routine",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "every-6-months",
+        "interval_note": {
+          "en": "Faecal testing or deworming 1–2 times a year for indoor ferrets; quarterly for ferrets walked outside, fed raw meat or hunting rodents.",
+          "ru": "Анализ кала или дегельминтизация 1–2 раза в год домашним хорькам; ежеквартально — хорькам, гуляющим на улице, получающим сырое мясо или ловящим грызунов."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Russian ferrets are commonly walked on harnesses in courtyards and parks, sharing ground contaminated by dogs and cats, and many receive raw-meat diets — both factors move a ferret from the minimal indoor schedule onto the quarterly one used for dogs and cats.",
+        "ru": "Российских хорьков часто выгуливают на шлейках во дворах и парках, по земле, обсеменённой собаками и кошками, и многие получают сырое мясо — оба фактора переводят хорька с минимальной «домашней» схемы на квартальную, как у собак и кошек."
+      },
+      "why": {
+        "en": "Gastrointestinal worms are relatively uncommon in strictly indoor ferrets, but outdoor walking, raw feeding and rodent contact expose them to the same parasites as dogs and cats, requiring the same preventive logic.",
+        "ru": "У строго домашних хорьков кишечные гельминты относительно редки, но уличные прогулки, сырой рацион и контакт с грызунами дают им тех же паразитов, что собакам и кошкам, и требуют той же логики профилактики."
+      },
+      "notes": {
+        "en": "Deworming products and their intervals are prescribed by a ferret-competent veterinarian, since ferrets use products off-label from the dog/cat range. Time a treatment 10–14 days before the annual vaccination visit, mirroring dog and cat practice, so one course serves both purposes.",
+        "ru": "Препараты и интервалы назначает врач, работающий с хорьками: хорькам средства из собачье-кошачьего арсенала применяют вне инструкции. Обработку удобно ставить за 10–14 дней до ежегодной вакцинации, как у собак и кошек, — один курс закрывает обе задачи."
+      },
+      "sources": [
+        {
+          "title": "Merck Veterinary Manual: Ferrets",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets"
+        },
+        {
+          "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
+          "url": "https://www.esccap.org/guidelines/gl1/"
+        }
+      ]
+    },
+    {
+      "id": "ferret-fleas-season",
+      "species": "ferret",
+      "parasite": {
+        "type": "fleas",
+        "en": "Fleas",
+        "ru": "Блохи"
+      },
+      "life_stage": "all",
+      "category": "seasonal",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "season-long-monthly",
+        "interval_note": {
+          "en": "Monthly during the warm season for ferrets that are walked outside or share a home with outdoor cats and dogs; year-round if the household has a flea history.",
+          "ru": "Ежемесячно в тёплый сезон хорькам, которых выгуливают на улице или которые живут с гуляющими кошками и собаками; круглогодично — если в доме была блошиная инвазия."
+        }
+      },
+      "seasonality": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "en": "Central Russia warm season, roughly April–October; extend or drop the pause per the household's risk.",
+        "ru": "Тёплый сезон средней полосы, ориентировочно апрель–октябрь; паузу удлиняют или отменяют по риску конкретного дома."
+      },
+      "russia_notes": {
+        "en": "Ferrets in Russian flats share the same basement-flea exposure as cats, and harness walks add outdoor pickup; ferrets catch cat fleas readily, so the ferret is included in any whole-household flea plan instead of being treated as exempt.",
+        "ru": "Хорьки в российских квартирах делят с кошками тот же риск подвальных блох, а прогулки на шлейке добавляют уличное заражение; кошачьи блохи охотно живут на хорьках, поэтому хорька включают в общедомовой противоблошиный план, а не считают исключением."
+      },
+      "why": {
+        "en": "Ferrets are readily infested by cat and dog fleas, scratch themselves raw and can develop anaemia when heavily infested, and an untreated ferret keeps the household flea cycle alive.",
+        "ru": "Хорьки легко заражаются кошачьими и собачьими блохами, расчёсываются до ран, при сильной инвазии возможна анемия, а необработанный хорёк поддерживает блошиный цикл во всём доме."
+      },
+      "notes": {
+        "en": "Flea products for ferrets are used off-label from the cat range and must be chosen by a veterinarian — dose and product class matter for this small species, and permethrin-class dog products are unsafe. All cats and dogs in the home are treated simultaneously with the ferret.",
+        "ru": "Средства от блох хорькам применяют вне инструкции из «кошачьего» арсенала, и выбирать их должен врач — для такого мелкого зверя критичны класс средства и дозировка, а собачьи препараты класса перметрина небезопасны. Всех кошек и собак в доме обрабатывают одновременно с хорьком."
+      },
+      "sources": [
+        {
+          "title": "Merck Veterinary Manual: Ferrets",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets"
+        },
+        {
+          "title": "CAPC Guidelines: Fleas",
+          "url": "https://capcvet.org/guidelines/fleas/"
+        }
+      ]
+    },
+    {
+      "id": "ferret-heartworm-endemic",
+      "species": "ferret",
+      "parasite": {
+        "type": "heartworm",
+        "en": "Heartworm (Dirofilaria immitis)",
+        "ru": "Дирофиляриоз (Dirofilaria immitis)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "season-long-monthly",
+        "interval_note": {
+          "en": "Monthly through the mosquito season for ferrets living in or travelling to endemic southern regions; first dose within a month of season start, last one month after it ends.",
+          "ru": "Ежемесячно весь сезон комаров хорькам, живущим в эндемичных южных регионах или выезжающим туда; первая обработка в течение месяца от начала сезона, последняя — через месяц после его конца."
+        }
+      },
+      "seasonality": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "en": "Mosquito season in southern Russia, roughly April–October.",
+        "ru": "Сезон комаров на юге России, ориентировочно апрель–октябрь."
+      },
+      "russia_notes": {
+        "en": "In the endemic south of Russia (Krasnodar Krai, Rostov, Astrakhan, Volgograd oblasts) ferrets face the same infected mosquitoes as dogs, including indoors, and a summer family trip south with a ferret counts as exposure just as it does for dogs.",
+        "ru": "На эндемичном юге России (Краснодарский край, Ростовская, Астраханская, Волгоградская области) хорьков кусают те же заражённые комары, что и собак, в том числе в помещении, а летняя семейная поездка на юг с хорьком считается риском так же, как для собаки."
+      },
+      "why": {
+        "en": "Ferrets are highly susceptible to heartworm, and because of their tiny heart even one or two adult worms can cause fatal heart failure, while treatment options for infected ferrets are extremely limited.",
+        "ru": "Хорьки высоко восприимчивы к дирофиляриозу, и из-за крошечного сердца даже один–два взрослых гельминта могут вызвать смертельную сердечную недостаточность, а возможности лечения заражённого хорька крайне ограничены."
+      },
+      "notes": {
+        "en": "Prevention uses macrocyclic-lactone-class products off-label under veterinary prescription, on the same season logic as for dogs. Diagnosis in ferrets is unreliable — antigen tests often miss single-worm infections — which is one more argument for never skipping the preventive season in endemic regions.",
+        "ru": "Профилактику ведут средствами класса макроциклических лактонов вне инструкции по назначению врача, по той же сезонной логике, что у собак. Диагностика у хорьков ненадёжна — антигенные тесты часто пропускают инвазию единичным гельминтом, — и это ещё один аргумент не пропускать профилактический сезон в эндемичных регионах."
+      },
+      "sources": [
+        {
+          "title": "Merck Veterinary Manual: Heartworm Disease in Dogs, Cats, and Ferrets",
+          "url": "https://www.merckvetmanual.com/circulatory-system/heartworm-disease/heartworm-disease-in-dogs-cats-and-ferrets"
+        },
+        {
+          "title": "American Heartworm Society Guidelines",
+          "url": "https://www.heartwormsociety.org/veterinary-resources/american-heartworm-society-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "ferret-ear-mites-checks",
+      "species": "ferret",
+      "parasite": {
+        "type": "ear-mites",
+        "en": "Ear mites (Otodectes cynotis)",
+        "ru": "Ушной клещ (Otodectes cynotis)"
+      },
+      "life_stage": "all",
+      "category": "risk-based",
+      "first_treatment_age_weeks": null,
+      "schedule": {
+        "interval": "monthly",
+        "interval_note": {
+          "en": "Monthly ear inspection at home; acaricidal treatment courses only for confirmed mites, prescribed by a veterinarian, with all ferrets, cats and dogs in the household treated together.",
+          "ru": "Ежемесячный домашний осмотр ушей; акарицидные курсы — только при подтверждённом клеще, по назначению врача, с одновременной обработкой всех хорьков, кошек и собак в доме."
+        }
+      },
+      "seasonality": null,
+      "russia_notes": {
+        "en": "Ear mites are among the most frequent parasite findings in pet ferrets at Russian exotic-animal appointments, typically arriving with a new ferret from a breeder or via the household cat, so newcomer checks and treating all species together are the practical core of control.",
+        "ru": "Ушной клещ — одна из самых частых паразитарных находок у хорьков на приёмах «экзотических» врачей в России; обычно он приезжает с новым хорьком от заводчика или через домашнюю кошку, поэтому осмотр новичков и одновременная обработка всех видов — практическая основа контроля."
+      },
+      "why": {
+        "en": "The same Otodectes mite circulates freely between ferrets, cats and dogs, and in ferrets infestations are often silent until dark discharge and otitis appear, so scheduled ear checks substitute for symptoms.",
+        "ru": "Один и тот же клещ Otodectes свободно циркулирует между хорьками, кошками и собаками, а у хорьков инвазия часто протекает незаметно до появления тёмных выделений и отита, поэтому плановые осмотры ушей заменяют собой симптомы."
+      },
+      "notes": {
+        "en": "Dark brown ear discharge in a ferret is normal in small amounts, which is why diagnosis needs microscopy rather than appearance alone. Treatment products are used off-label under veterinary guidance and courses must span the roughly three-week mite life cycle, repeating as prescribed.",
+        "ru": "Тёмно-коричневый ушной секрет у хорька в небольшом количестве — норма, поэтому диагноз ставится микроскопией, а не «на глаз». Препараты применяются вне инструкции под контролем врача, курс должен перекрывать примерно трёхнедельный цикл клеща с повторами по назначению."
+      },
+      "sources": [
+        {
+          "title": "Merck Veterinary Manual: Ferrets",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets"
+        },
+        {
+          "title": "VCA Animal Hospitals: Ear Mites in Cats and Dogs",
+          "url": "https://vcahospitals.com/know-your-pet/ear-mites-otodectes-in-cats-and-dogs"
+        }
+      ]
+    }
+  ]
+}
