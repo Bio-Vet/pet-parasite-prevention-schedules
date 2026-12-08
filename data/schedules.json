@@ -2,7 +2,8 @@
   "meta": {
     "name": "pet-parasite-prevention-schedules",
     "description": "Vet-reviewed typical parasite prevention schedules for dogs, cats, rabbits and ferrets: deworming, flea/tick prevention, heartworm — intervals, first-treatment age, seasonality with Russia-specific notes",
-    "version": "1.0.0",
+    "version": "1.0.1",
+    "changes_1_0_1": "2026-12-08: pre-vaccination deworming window changed from 10–14 to 7–14 days before the vaccination visit, in line with the current client guidance of the BioVet clinic network. Intervals of routine treatments are unchanged.",
     "license": "CC-BY-4.0",
     "attribution": "BioVet veterinary clinic network, Moscow — https://bio.vet",
     "reviewed_by": "BioVet veterinary clinic network, Moscow — dog and cat schedules reviewed by practising veterinarians",
@@ -44,8 +45,8 @@
         "ru": "Щенки часто заражаются круглыми червями ещё внутриутробно через плаценту и после рождения с молоком матери, поэтому обработку начинают до того, как яйца гельминтов вообще появятся в кале щенка."
       },
       "notes": {
-        "en": "The nursing dam is treated at the same visits as the litter, since she is the main source of reinfection. Plan deworming so the last dose before the first vaccination falls 10–14 days ahead of the vaccine visit; a heavily parasitised puppy responds worse to vaccination.",
-        "ru": "Кормящую суку обрабатывают одновременно с помётом — именно она главный источник повторного заражения. Дегельминтизацию планируют так, чтобы последняя обработка перед первой прививкой пришлась за 10–14 дней до визита: сильно заражённый щенок хуже отвечает на вакцину."
+        "en": "The nursing dam is treated at the same visits as the litter, since she is the main source of reinfection. Plan deworming so the last dose before the first vaccination falls 7–14 days ahead of the vaccine visit; a heavily parasitised puppy responds worse to vaccination.",
+        "ru": "Кормящую суку обрабатывают одновременно с помётом — именно она главный источник повторного заражения. Дегельминтизацию планируют так, чтобы последняя обработка перед первой прививкой пришлась за 7–14 дней до визита: сильно заражённый щенок хуже отвечает на вакцину."
       },
       "sources": [
         {
@@ -90,8 +91,8 @@
         "ru": "Растущие собаки восприимчивее взрослых к заражению круглыми червями и активно исследуют среду, поэтому ежемесячный интервал закрывает промежуток между щенячьей серией и взрослой рутинной схемой."
       },
       "notes": {
-        "en": "If a booster vaccination is planned in this period, time one of the monthly treatments 10–14 days before the vaccine visit instead of adding an extra dose. Faecal testing can replace calendar treatments where the owner prefers a test-based approach agreed with the veterinarian.",
-        "ru": "Если в этот период планируется ревакцинация, одну из ежемесячных обработок сдвигают на 10–14 дней до визита, а не добавляют лишнюю. По согласованию с врачом календарные обработки можно заменить регулярными анализами кала."
+        "en": "If a booster vaccination is planned in this period, time one of the monthly treatments 7–14 days before the vaccine visit instead of adding an extra dose. Faecal testing can replace calendar treatments where the owner prefers a test-based approach agreed with the veterinarian.",
+        "ru": "Если в этот период планируется ревакцинация, одну из ежемесячных обработок сдвигают на 7–14 дней до визита, а не добавляют лишнюю. По согласованию с врачом календарные обработки можно заменить регулярными анализами кала."
       },
       "sources": [
         {
@@ -202,14 +203,14 @@
       "schedule": {
         "interval": "before-vaccination",
         "interval_note": {
-          "en": "A single treatment 10–14 days before each vaccination visit, unless a recent routine treatment already falls in that window.",
-          "ru": "Однократная обработка за 10–14 дней до каждого визита на вакцинацию, если в это окно не попадает недавняя плановая обработка."
+          "en": "A single treatment 7–14 days before each vaccination visit, unless a recent routine treatment already falls in that window.",
+          "ru": "Однократная обработка за 7–14 дней до каждого визита на вакцинацию, если в это окно не попадает недавняя плановая обработка."
         }
       },
       "seasonality": null,
       "russia_notes": {
-        "en": "Pre-vaccination deworming 10–14 days ahead is a firmly established rule of Russian clinical practice and is usually checked by the veterinarian before signing the vaccination record, so owners should keep the treatment date documented.",
-        "ru": "Дегельминтизация за 10–14 дней до прививки — устоявшееся правило российской клинической практики; врач обычно проверяет её перед отметкой о вакцинации, поэтому дату обработки стоит фиксировать документально."
+        "en": "Pre-vaccination deworming 7–14 days ahead is a firmly established rule of Russian clinical practice and is usually checked by the veterinarian before signing the vaccination record, so owners should keep the treatment date documented.",
+        "ru": "Дегельминтизация за 7–14 дней до прививки — устоявшееся правило российской клинической практики; врач обычно проверяет её перед отметкой о вакцинации, поэтому дату обработки стоит фиксировать документально."
       },
       "why": {
         "en": "A significant worm burden diverts and suppresses the immune response, so vaccinating a parasitised dog risks a weaker, shorter-lived protection than the same vaccine given to a treated animal.",
@@ -686,8 +687,8 @@
       },
       "seasonality": null,
       "russia_notes": {
-        "en": "Kittens in Russia are commonly rehomed at 1.5–2 months from private litters with no treatment history, so the new owner's first veterinary visit routinely starts the schedule from zero and times the first vaccination 10–14 days after a deworming dose.",
-        "ru": "Котят в России часто отдают в 1,5–2 месяца из домашних помётов без истории обработок, поэтому первый визит нового владельца к врачу обычно начинает схему с нуля, а первую прививку ставят через 10–14 дней после дегельминтизации."
+        "en": "Kittens in Russia are commonly rehomed at 1.5–2 months from private litters with no treatment history, so the new owner's first veterinary visit routinely starts the schedule from zero and times the first vaccination 7–14 days after a deworming dose.",
+        "ru": "Котят в России часто отдают в 1,5–2 месяца из домашних помётов без истории обработок, поэтому первый визит нового владельца к врачу обычно начинает схему с нуля, а первую прививку ставят через 7–14 дней после дегельминтизации."
       },
       "why": {
         "en": "Kittens are not infected with roundworms before birth but acquire them through the queen's milk from the first days, so treatment starts slightly later than in puppies yet must still outpace egg shedding.",
@@ -778,8 +779,8 @@
         "ru": "Даже строго домашняя кошка встречается с яйцами гельминтов на обуви владельца, в сыром корме и через блох, поэтому редкая, но регулярная схема удерживает этот низкий риск действительно низким."
       },
       "notes": {
-        "en": "Deworming 10–14 days before the annual vaccination visit conveniently covers one of the two yearly treatments. If the cat catches even an occasional housefly-hunting habit on the balcony or starts receiving raw diets, the veterinarian usually moves it to the quarterly schedule.",
-        "ru": "Дегельминтизация за 10–14 дней до ежегодной вакцинации удобно закрывает одну из двух годовых обработок. Если кошка начинает охотиться хотя бы на насекомых на балконе или переходит на сырой рацион, врач обычно переводит её на квартальную схему."
+        "en": "Deworming 7–14 days before the annual vaccination visit conveniently covers one of the two yearly treatments. If the cat catches even an occasional housefly-hunting habit on the balcony or starts receiving raw diets, the veterinarian usually moves it to the quarterly schedule.",
+        "ru": "Дегельминтизация за 7–14 дней до ежегодной вакцинации удобно закрывает одну из двух годовых обработок. Если кошка начинает охотиться хотя бы на насекомых на балконе или переходит на сырой рацион, врач обычно переводит её на квартальную схему."
       },
       "sources": [
         {
@@ -848,14 +849,14 @@
       "schedule": {
         "interval": "before-vaccination",
         "interval_note": {
-          "en": "A single treatment 10–14 days before each vaccination visit, unless a recent routine treatment already falls in that window.",
-          "ru": "Однократная обработка за 10–14 дней до каждого визита на вакцинацию, если в это окно не попадает недавняя плановая обработка."
+          "en": "A single treatment 7–14 days before each vaccination visit, unless a recent routine treatment already falls in that window.",
+          "ru": "Однократная обработка за 7–14 дней до каждого визита на вакцинацию, если в это окно не попадает недавняя плановая обработка."
         }
       },
       "seasonality": null,
       "russia_notes": {
-        "en": "As with dogs, the 10–14-day pre-vaccination deworming is standard Russian clinic practice for cats; for indoor cats on the twice-yearly scheme it is convenient to anchor one of the treatments to the annual vaccination date.",
-        "ru": "Как и у собак, дегельминтизация за 10–14 дней до прививки — стандарт российской клинической практики для кошек; домашним кошкам на схеме дважды в год удобно привязывать одну из обработок к дате ежегодной вакцинации."
+        "en": "As with dogs, the 7–14-day pre-vaccination deworming is standard Russian clinic practice for cats; for indoor cats on the twice-yearly scheme it is convenient to anchor one of the treatments to the annual vaccination date.",
+        "ru": "Как и у собак, дегельминтизация за 7–14 дней до прививки — стандарт российской клинической практики для кошек; домашним кошкам на схеме дважды в год удобно привязывать одну из обработок к дате ежегодной вакцинации."
       },
       "why": {
         "en": "A worm-burdened cat mounts a weaker immune response to vaccination, so clearing parasites beforehand protects the value of the vaccine itself rather than being a formality.",
@@ -1438,8 +1439,8 @@
         "ru": "У строго домашних хорьков кишечные гельминты относительно редки, но уличные прогулки, сырой рацион и контакт с грызунами дают им тех же паразитов, что собакам и кошкам, и требуют той же логики профилактики."
       },
       "notes": {
-        "en": "Deworming products and their intervals are prescribed by a ferret-competent veterinarian, since ferrets use products off-label from the dog/cat range. Time a treatment 10–14 days before the annual vaccination visit, mirroring dog and cat practice, so one course serves both purposes.",
-        "ru": "Препараты и интервалы назначает врач, работающий с хорьками: хорькам средства из собачье-кошачьего арсенала применяют вне инструкции. Обработку удобно ставить за 10–14 дней до ежегодной вакцинации, как у собак и кошек, — один курс закрывает обе задачи."
+        "en": "Deworming products and their intervals are prescribed by a ferret-competent veterinarian, since ferrets use products off-label from the dog/cat range. Time a treatment 7–14 days before the annual vaccination visit, mirroring dog and cat practice, so one course serves both purposes.",
+        "ru": "Препараты и интервалы назначает врач, работающий с хорьками: хорькам средства из собачье-кошачьего арсенала применяют вне инструкции. Обработку удобно ставить за 7–14 дней до ежегодной вакцинации, как у собак и кошек, — один курс закрывает обе задачи."
       },
       "sources": [
         {
