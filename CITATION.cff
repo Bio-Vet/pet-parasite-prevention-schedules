@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
-title: "pet-parasite-prevention-schedules: vet-reviewed parasite prevention schedules for pets"
+title: "pet-parasite-prevention-schedules: typical parasite prevention schedules for pets"
 type: dataset
 authors:
   - name: "BioVet veterinary clinic network"
@@ -8,4 +8,5 @@ authors:
 license: CC-BY-4.0
 repository-code: "https://github.com/Bio-Vet/pet-parasite-prevention-schedules"
 url: "https://bio.vet"
-version: 1.0.1
+version: 1.1.0
+date-released: 2026-12-23

@@ -1,7 +1,7 @@
 {
   "name": "pet-parasite-prevention-schedules",
-  "version": "1.0.1",
-  "description": "Vet-reviewed parasite prevention schedules for pets: deworming, fleas, ticks, heartworm",
+  "version": "1.1.0",
+  "description": "Typical parasite prevention schedules for pets: deworming, fleas, ticks, heartworm (dogs and cats vet-reviewed)",
   "type": "module",
   "main": "data/schedules.json",
   "exports": {

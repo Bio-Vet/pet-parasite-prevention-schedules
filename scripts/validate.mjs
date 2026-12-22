@@ -37,6 +37,8 @@ for (const it of d.schedules ?? []) {
 }
 if ((d.schedules ?? []).length < 25) err(`only ${(d.schedules ?? []).length} schedules (<25)`);
 
+if (d.meta?.changelog?.at(-1)?.version !== d.meta?.version) err("meta.changelog: last entry must describe meta.version");
+
 if (errors.length) {
 	console.error("FAILED:\n" + errors.map((e) => "  - " + e).join("\n"));
 	process.exit(1);

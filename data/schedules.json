@@ -1,12 +1,12 @@
 {
   "meta": {
     "name": "pet-parasite-prevention-schedules",
-    "description": "Vet-reviewed typical parasite prevention schedules for dogs, cats, rabbits and ferrets: deworming, flea/tick prevention, heartworm — intervals, first-treatment age, seasonality with Russia-specific notes",
-    "version": "1.0.1",
+    "description": "Typical parasite prevention schedules for dogs, cats, rabbits and ferrets: deworming, flea/tick prevention, heartworm — intervals, first-treatment age, seasonality with Russia-specific notes. Dog and cat schedules are vet-reviewed, rabbit and ferret ones await an exotics vet — see review_status",
+    "version": "1.1.0",
     "changes_1_0_1": "2026-12-08: pre-vaccination deworming window changed from 10–14 to 7–14 days before the vaccination visit, in line with the current client guidance of the BioVet clinic network. Intervals of routine treatments are unchanged.",
     "license": "CC-BY-4.0",
     "attribution": "BioVet veterinary clinic network, Moscow — https://bio.vet",
-    "reviewed_by": "BioVet veterinary clinic network, Moscow — dog and cat schedules reviewed by practising veterinarians",
+    "reviewed_by": "BioVet veterinary clinic network, Moscow — dog and cat schedules reviewed by practising veterinarians (2026-08-20); cat deworming intervals and the autumn tick peak follow BioVet pages checked by the vets on 2026-12-02 and 2026-08-25",
     "last_review": "2026-08-20",
     "disclaimer": "Typical prevention schedules for healthy animals. Exact products, doses and frequency are chosen by a veterinarian based on the animal's weight, age, lifestyle and region. Educational data — not a substitute for veterinary advice.",
     "review_status": {
@@ -14,7 +14,24 @@
       "cat": "reviewed 2026-08-20",
       "rabbit": "pending review by an exotics vet",
       "ferret": "pending review by an exotics vet"
-    }
+    },
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-08-25",
+        "changes": "First release: 35 schedules; dogs and cats reviewed by BioVet veterinarians on 2026-08-20, with their note on fipronil spray from 2 days of age."
+      },
+      {
+        "version": "1.0.1",
+        "date": "2026-12-08",
+        "changes": "Pre-vaccination deworming window: 7–14 days before the visit (was 10–14)."
+      },
+      {
+        "version": "1.1.0",
+        "date": "2026-12-23",
+        "changes": "Changed, following client guidance checked by BioVet veterinarians on 2026-12-02: indoor cats are dewormed every 3 months (was 1–2 times a year), cats with outdoor access — monthly (was every 3 months), kittens — every 2–3 weeks until about 3 months (was every 2 weeks until 9 weeks). Changed: the second tick peak in central Russia is September–October (was August–September), as in the page the vets checked on 2026-08-25. Corrected in the ferret rows: \"off-label only\" contradicted their own sources — a few products are licensed for ferrets; the routine worm interval is marked as provisional, because RSPCA Australia sees little need for it in indoor ferrets. Sources: a dead link and references to pages that do not cover the topic replaced in 8 rows. Ids, all other intervals, ages and season months are unchanged; rabbit and ferret schedules still await an exotics vet."
+      }
+    ]
   },
   "schedules": [
     {
@@ -226,8 +243,8 @@
           "url": "https://www.esccap.org/guidelines/gl1/"
         },
         {
-          "title": "WSAVA Vaccination Guidelines",
-          "url": "https://wsava.org/global-guidelines/vaccination-guidelines/"
+          "title": "BioVet: preparing a dog for vaccination",
+          "url": "https://bio.vet/wiki/privivki/sobaki/podgotovka-k-vakcinacii/"
         }
       ]
     },
@@ -343,20 +360,20 @@
           9,
           10
         ],
-        "en": "Central Russia: April–October, with tick activity peaks in May and August–September.",
-        "ru": "Средняя полоса России: апрель–октябрь, пики активности клещей — май и август–сентябрь."
+        "en": "Central Russia: April–October, with tick activity peaks in spring (April–May) and in autumn (September–October). The season ends with stable frosts — usually in late October, in a mild autumn in the first half of November.",
+        "ru": "Средняя полоса России: апрель–октябрь, пики активности клещей — весной (апрель–май) и осенью (сентябрь–октябрь). Сезон заканчивается с устойчивыми заморозками — обычно в конце октября, в мягкую осень — в первой половине ноября."
       },
       "russia_notes": {
-        "en": "Ticks in central Russia wake at sustained temperatures around +5 °C and are abundant in city parks, courtyards and dacha plots — not only in forests; warm autumns keep them active into late October, so protection is not stopped at the first cold night.",
-        "ru": "Клещи в средней полосе просыпаются при устойчивых +5 °C и обильны в городских парках, дворах и на дачных участках, а не только в лесу; тёплая осень держит их активными до конца октября, поэтому защиту не бросают после первой холодной ночи."
+        "en": "Ticks in central Russia wake at sustained temperatures around +5 °C and are abundant in city parks, courtyards and dacha plots — not only in forests; they stay active into late October and in a mild autumn into the first half of November, so protection is not stopped at the first cold night.",
+        "ru": "Клещи в средней полосе просыпаются при устойчивых +5 °C и обильны в городских парках, дворах и на дачных участках, а не только в лесу; они активны до конца октября, а в мягкую осень — до первой половины ноября, поэтому защиту не бросают после первой холодной ночи."
       },
       "why": {
         "en": "Ixodid ticks in central Russia transmit canine babesiosis (piroplasmosis), one of the most dangerous seasonal dog diseases, while fleas cause allergic dermatitis and carry tapeworm larvae, so season-long coverage is essential.",
         "ru": "Иксодовые клещи в средней полосе передают пироплазмоз — одну из самых опасных сезонных болезней собак, а блохи вызывают аллергический дерматит и переносят личинок огуречного цепня, поэтому нужна защита на весь сезон."
       },
       "notes": {
-        "en": "Different product classes protect for different periods, so the renewal date is taken from the specific product chosen with the veterinarian, and a gap of even one week during the May or late-summer peak is the typical history behind a babesiosis case. Bathing and swimming can shorten the protection of some external products.",
-        "ru": "Разные классы средств защищают разный срок, поэтому дату обновления берут по конкретному препарату, выбранному с врачом; разрыв даже в неделю на майском или позднелетнем пике — типичная предыстория пироплазмоза. Купание может сокращать срок действия части наружных средств."
+        "en": "Different product classes protect for different periods, so the renewal date is taken from the specific product chosen with the veterinarian, and a gap of even one week during the spring or autumn peak is the typical history behind a babesiosis case. Bathing and swimming can shorten the protection of some external products.",
+        "ru": "Разные классы средств защищают разный срок, поэтому дату обновления берут по конкретному препарату, выбранному с врачом; разрыв даже в неделю на весеннем или осеннем пике — типичная предыстория пироплазмоза. Купание может сокращать срок действия части наружных средств."
       },
       "sources": [
         {
@@ -370,6 +387,10 @@
         {
           "title": "ESCCAP GL5: Control of Vector-Borne Diseases in Dogs and Cats",
           "url": "https://www.esccap.org/guidelines/gl5/"
+        },
+        {
+          "title": "BioVet: ticks in autumn — the second activity peak",
+          "url": "https://bio.vet/wiki/privivki/sobaki/kleshchi-osenyu/"
         }
       ]
     },
@@ -499,12 +520,12 @@
           9,
           10
         ],
-        "en": "Whole tick season; most critical during the May and August–September activity peaks.",
-        "ru": "Весь клещевой сезон; особенно критично в пики активности — май и август–сентябрь."
+        "en": "Whole tick season; most critical during the activity peaks in spring (April–May) and in autumn (September–October).",
+        "ru": "Весь клещевой сезон; особенно критично в пики активности — весной (апрель–май) и осенью (сентябрь–октябрь)."
       },
       "russia_notes": {
-        "en": "Canine babesiosis (piroplasmosis) is among the most common seasonal canine diseases in central Russia, with Dermacentor ticks abundant in city parks and courtyard lawns; clinics see admission waves exactly on the May and late-summer peaks, and early removal plus early testing after symptoms saves lives.",
-        "ru": "Пироплазмоз — одна из самых частых сезонных болезней собак в средней полосе; клещи Dermacentor обычны в городских парках и на дворовых газонах. Клиники видят волны поступлений точно в майский и позднелетний пики; раннее снятие клеща и ранняя диагностика при симптомах спасают жизнь."
+        "en": "Canine babesiosis (piroplasmosis) is among the most common seasonal canine diseases in central Russia, with Dermacentor ticks abundant in city parks and courtyard lawns; clinics see admission waves on the spring and autumn peaks, and early removal plus early testing after symptoms saves lives.",
+        "ru": "Пироплазмоз — одна из самых частых сезонных болезней собак в средней полосе; клещи Dermacentor обычны в городских парках и на дворовых газонах. Клиники видят волны поступлений в весенний и осенний пики; раннее снятие клеща и ранняя диагностика при симптомах спасают жизнь."
       },
       "why": {
         "en": "Transmission of Babesia from an attached tick usually takes one to two days, so finding and removing ticks within hours of the walk sharply reduces infection risk even when a tick has bitten through the acaricide barrier.",
@@ -522,6 +543,10 @@
         {
           "title": "CAPC Guidelines: Ticks",
           "url": "https://capcvet.org/guidelines/ticks/"
+        },
+        {
+          "title": "BioVet: ticks in autumn — the second activity peak",
+          "url": "https://bio.vet/wiki/privivki/sobaki/kleshchi-osenyu/"
         }
       ]
     },
@@ -681,8 +706,8 @@
       "schedule": {
         "interval": "every-2-weeks",
         "interval_note": {
-          "en": "Start at 3 weeks of age, repeat every 2 weeks until about 9 weeks (2 weeks past weaning), then monthly until 6 months.",
-          "ru": "Начать с 3-недельного возраста, повторять каждые 2 недели примерно до 9 недель (2 недели после отъёма), затем ежемесячно до 6 месяцев."
+          "en": "Start at 3 weeks of age, repeat every 2–3 weeks (CAPC: every 2 weeks from 2 weeks of age) until about 3 months, then monthly until 6 months; after that the adult schedule — every 3 months for indoor cats, more often with outdoor access.",
+          "ru": "Начать с 3-недельного возраста, повторять каждые 2–3 недели (CAPC — каждые 2 недели с 2-недельного возраста) примерно до 3 месяцев, затем раз в месяц до 6 месяцев; после полугода — взрослая схема: раз в 3 месяца при домашнем образе жизни и чаще, если есть доступ на улицу."
         }
       },
       "seasonality": null,
@@ -706,6 +731,10 @@
         {
           "title": "CAPC Guidelines: Ascarid",
           "url": "https://capcvet.org/guidelines/ascarid/"
+        },
+        {
+          "title": "BioVet: how often to deworm a cat",
+          "url": "https://bio.vet/wiki/voprosy/koshki/kak-chasto-glistogonit-koshku/"
         }
       ]
     },
@@ -721,10 +750,10 @@
       "category": "routine",
       "first_treatment_age_weeks": null,
       "schedule": {
-        "interval": "quarterly",
+        "interval": "monthly",
         "interval_note": {
-          "en": "At least 4 treatments per year (every 3 months) for cats with outdoor access; raise to monthly for active hunters.",
-          "ru": "Не реже 4 обработок в год (раз в 3 месяца) для кошек с доступом на улицу; активным охотницам частоту повышают до ежемесячной."
+          "en": "Monthly for cats with outdoor access (ESCCAP's minimum is 4 treatments a year).",
+          "ru": "Раз в месяц кошкам с доступом на улицу (минимум ESCCAP — 4 обработки в год)."
         }
       },
       "seasonality": null,
@@ -748,6 +777,10 @@
         {
           "title": "CAPC Guidelines: Cestodes (tapeworms)",
           "url": "https://capcvet.org/guidelines/cestodes/"
+        },
+        {
+          "title": "BioVet: how often to deworm a cat",
+          "url": "https://bio.vet/wiki/voprosy/koshki/kak-chasto-glistogonit-koshku/"
         }
       ]
     },
@@ -763,10 +796,10 @@
       "category": "routine",
       "first_treatment_age_weeks": null,
       "schedule": {
-        "interval": "every-6-months",
+        "interval": "quarterly",
         "interval_note": {
-          "en": "1–2 treatments per year for strictly indoor cats, or faecal testing at the same rhythm; frequency rises immediately if raw feeding, fleas or a new animal appear.",
-          "ru": "1–2 обработки в год для строго домашних кошек либо анализы кала в том же ритме; частота сразу растёт при сыром рационе, блохах или появлении нового животного."
+          "en": "Every 3 months (4 treatments a year), even for cats that never go outside; ESCCAP's minimum for strictly indoor cats is 1–2 treatments or faecal tests a year. Monthly if the cat eats raw meat or fish.",
+          "ru": "Раз в 3 месяца (4 обработки в год), в том числе кошкам, которые не выходят на улицу; минимум ESCCAP для строго домашних — 1–2 обработки или анализа кала в год. При сыром мясе или рыбе — раз в месяц."
         }
       },
       "seasonality": null,
@@ -775,12 +808,12 @@
         "ru": "Для российских квартирных кошек реальные пути заражения — сырое мясо и рыба с рынка, яйца гельминтов на обуви и подвальные блохи, передающие огуречного цепня, поэтому «она не выходит на улицу» снижает частоту обработок, но не отменяет профилактику совсем."
       },
       "why": {
-        "en": "Even a strictly indoor cat meets worm eggs on the owner's shoes, in raw food and via fleas, so a reduced but regular schedule keeps this low risk actually low.",
-        "ru": "Даже строго домашняя кошка встречается с яйцами гельминтов на обуви владельца, в сыром корме и через блох, поэтому редкая, но регулярная схема удерживает этот низкий риск действительно низким."
+        "en": "Even a strictly indoor cat meets worm eggs on the owner's shoes, in raw food and via fleas, so a regular quarterly schedule keeps this low risk actually low.",
+        "ru": "Даже строго домашняя кошка встречается с яйцами гельминтов на обуви владельца, в сыром корме и через блох, поэтому регулярная схема раз в 3 месяца удерживает этот низкий риск действительно низким."
       },
       "notes": {
-        "en": "Deworming 7–14 days before the annual vaccination visit conveniently covers one of the two yearly treatments. If the cat catches even an occasional housefly-hunting habit on the balcony or starts receiving raw diets, the veterinarian usually moves it to the quarterly schedule.",
-        "ru": "Дегельминтизация за 7–14 дней до ежегодной вакцинации удобно закрывает одну из двух годовых обработок. Если кошка начинает охотиться хотя бы на насекомых на балконе или переходит на сырой рацион, врач обычно переводит её на квартальную схему."
+        "en": "Deworming 7–14 days before the annual vaccination visit conveniently covers one of the four yearly treatments. If the cat starts going outside, hunting or eating a raw diet, the veterinarian usually moves it to the monthly schedule.",
+        "ru": "Дегельминтизация за 7–14 дней до ежегодной вакцинации удобно закрывает одну из четырёх годовых обработок. Если кошка начинает выходить на улицу, охотиться или переходит на сырой рацион, врач обычно переводит её на обработки раз в месяц."
       },
       "sources": [
         {
@@ -790,6 +823,10 @@
         {
           "title": "CAPC Guidelines: Ascarid",
           "url": "https://capcvet.org/guidelines/ascarid/"
+        },
+        {
+          "title": "BioVet: how often to deworm a cat",
+          "url": "https://bio.vet/wiki/voprosy/koshki/kak-chasto-glistogonit-koshku/"
         }
       ]
     },
@@ -813,8 +850,8 @@
       },
       "seasonality": null,
       "russia_notes": {
-        "en": "In Russia this schedule usually applies seasonally: the same flat-dwelling cat becomes an intensive mouser for the dacha months, so many owners run the monthly scheme from May to September and return to the reduced indoor rhythm in winter.",
-        "ru": "В России эта схема обычно применяется сезонно: та же квартирная кошка на дачные месяцы превращается в активного мышелова, поэтому многие владельцы держат ежемесячный ритм с мая по сентябрь, а зимой возвращаются к редкой «домашней» схеме."
+        "en": "In Russia this schedule usually applies seasonally: the same flat-dwelling cat becomes an intensive mouser for the dacha months, so many owners run the monthly scheme from May to September and return to the indoor schedule — every 3 months — in winter.",
+        "ru": "В России эта схема обычно применяется сезонно: та же квартирная кошка на дачные месяцы превращается в активного мышелова, поэтому многие владельцы держат ежемесячный ритм с мая по сентябрь, а зимой возвращаются к домашней схеме — раз в 3 месяца."
       },
       "why": {
         "en": "Every caught rodent is a potential dose of tapeworm and roundworm larvae, so a hunting cat reinfects itself within weeks of any treatment and only a monthly rhythm keeps pace.",
@@ -832,6 +869,10 @@
         {
           "title": "CAPC Guidelines: Cestodes (tapeworms)",
           "url": "https://capcvet.org/guidelines/cestodes/"
+        },
+        {
+          "title": "BioVet: how often to deworm a cat",
+          "url": "https://bio.vet/wiki/voprosy/koshki/kak-chasto-glistogonit-koshku/"
         }
       ]
     },
@@ -855,8 +896,8 @@
       },
       "seasonality": null,
       "russia_notes": {
-        "en": "As with dogs, the 7–14-day pre-vaccination deworming is standard Russian clinic practice for cats; for indoor cats on the twice-yearly scheme it is convenient to anchor one of the treatments to the annual vaccination date.",
-        "ru": "Как и у собак, дегельминтизация за 7–14 дней до прививки — стандарт российской клинической практики для кошек; домашним кошкам на схеме дважды в год удобно привязывать одну из обработок к дате ежегодной вакцинации."
+        "en": "As with dogs, the 7–14-day pre-vaccination deworming is standard Russian clinic practice for cats; for indoor cats on the every-3-months scheme it is convenient to anchor one of the treatments to the annual vaccination date.",
+        "ru": "Как и у собак, дегельминтизация за 7–14 дней до прививки — стандарт российской клинической практики для кошек; домашним кошкам на схеме раз в 3 месяца удобно привязывать одну из обработок к дате ежегодной вакцинации."
       },
       "why": {
         "en": "A worm-burdened cat mounts a weaker immune response to vaccination, so clearing parasites beforehand protects the value of the vaccine itself rather than being a formality.",
@@ -872,8 +913,8 @@
           "url": "https://www.esccap.org/guidelines/gl1/"
         },
         {
-          "title": "WSAVA Vaccination Guidelines",
-          "url": "https://wsava.org/global-guidelines/vaccination-guidelines/"
+          "title": "BioVet: preparing a cat for vaccination",
+          "url": "https://bio.vet/wiki/privivki/koshki/podgotovka-k-vakcinacii/"
         }
       ]
     },
@@ -1303,8 +1344,8 @@
         "ru": "Типичный российский сценарий — дачное лето, когда гуляющая кошка приносит блох в дом, где живёт и кролик; безопасный план — сначала обработать кошку и помещение, а кролику давать только средство, чью безопасность для кроликов подтвердил врач."
       },
       "why": {
-        "en": "Rabbits catch cat and dog fleas from housemates, suffer itching and anaemia when heavily infested, and in regions with myxomatosis fleas are also mechanical vectors of that fatal virus.",
-        "ru": "Кролики заражаются кошачьими и собачьими блохами от соседей по дому, страдают от зуда и анемии при сильной инвазии, а в зонах миксоматоза блохи ещё и механически переносят этот смертельный вирус."
+        "en": "Rabbits catch cat and dog fleas from housemates, suffer itching and anaemia when heavily infested, and in regions with myxomatosis fleas are also mechanical vectors of that often-fatal virus.",
+        "ru": "Кролики заражаются кошачьими и собачьими блохами от соседей по дому, страдают от зуда и анемии при сильной инвазии, а в зонах миксоматоза блохи ещё и механически переносят этот часто смертельный вирус."
       },
       "notes": {
         "en": "Never apply fipronil-class products to rabbits — they are toxic to the species despite being routine for dogs and cats; permethrin-class products are equally unsuitable. Because so few products are rabbit-safe, this is a prescription decision, and controlling fleas on the predators in the household is the actual fix.",
@@ -1316,8 +1357,8 @@
           "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/parasitic-diseases-of-rabbits"
         },
         {
-          "title": "PDSA: Fleas in rabbits (pet health hub)",
-          "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/fleas-in-cats-dogs-and-rabbits"
+          "title": "University of Illinois: fipronil is toxic to rabbits",
+          "url": "https://vetmed.illinois.edu/pet-health-columns/rabbits-fipronil-toxic/"
         }
       ]
     },
@@ -1368,8 +1409,8 @@
           "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/flystrike-in-rabbits"
         },
         {
-          "title": "Merck Veterinary Manual: Parasitic Diseases of Rabbits",
-          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/parasitic-diseases-of-rabbits"
+          "title": "RSPCA: Rabbit health — signs of illness and care",
+          "url": "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/health"
         }
       ]
     },
@@ -1439,13 +1480,13 @@
         "ru": "У строго домашних хорьков кишечные гельминты относительно редки, но уличные прогулки, сырой рацион и контакт с грызунами дают им тех же паразитов, что собакам и кошкам, и требуют той же логики профилактики."
       },
       "notes": {
-        "en": "Deworming products and their intervals are prescribed by a ferret-competent veterinarian, since ferrets use products off-label from the dog/cat range. Time a treatment 7–14 days before the annual vaccination visit, mirroring dog and cat practice, so one course serves both purposes.",
-        "ru": "Препараты и интервалы назначает врач, работающий с хорьками: хорькам средства из собачье-кошачьего арсенала применяют вне инструкции. Обработку удобно ставить за 7–14 дней до ежегодной вакцинации, как у собак и кошек, — один курс закрывает обе задачи."
+        "en": "Deworming products and their intervals are prescribed by a ferret-competent veterinarian, since ferrets use products off-label from the dog/cat range. Time a treatment 7–14 days before the annual vaccination visit, mirroring dog and cat practice, so one course serves both purposes. Sources differ: RSPCA Australia considers indoor ferrets without contact with other ferrets unlikely to need treatment after the first faecal check; no published routine interval for ferrets was found, so this interval is provisional and awaits an exotics vet.",
+        "ru": "Препараты и интервалы назначает врач, работающий с хорьками: хорькам средства из собачье-кошачьего арсенала применяют вне инструкции. Обработку удобно ставить за 7–14 дней до ежегодной вакцинации, как у собак и кошек, — один курс закрывает обе задачи. Источники расходятся: RSPCA (Австралия) считает, что домашним хорькам без контакта с чужими хорьками после первичного анализа кала обработка, скорее всего, не понадобится; опубликованного планового интервала для хорьков мы не нашли — частота предварительная и ждёт врача-экзотолога."
       },
       "sources": [
         {
-          "title": "Merck Veterinary Manual: Ferrets",
-          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets"
+          "title": "RSPCA Knowledgebase: Can my ferrets get parasites?",
+          "url": "https://kb.rspca.org.au/categories/companion-animals/other-pets/ferrets/can-my-ferrets-get-parasites"
         },
         {
           "title": "ESCCAP GL1: Worm Control in Dogs and Cats",
@@ -1493,17 +1534,21 @@
         "ru": "Хорьки легко заражаются кошачьими и собачьими блохами, расчёсываются до ран, при сильной инвазии возможна анемия, а необработанный хорёк поддерживает блошиный цикл во всём доме."
       },
       "notes": {
-        "en": "Flea products for ferrets are used off-label from the cat range and must be chosen by a veterinarian — dose and product class matter for this small species, and permethrin-class dog products are unsafe. All cats and dogs in the home are treated simultaneously with the ferret.",
-        "ru": "Средства от блох хорькам применяют вне инструкции из «кошачьего» арсенала, и выбирать их должен врач — для такого мелкого зверя критичны класс средства и дозировка, а собачьи препараты класса перметрина небезопасны. Всех кошек и собак в доме обрабатывают одновременно с хорьком."
+        "en": "Few flea products are licensed for ferrets, others are used off-label from the cat range, so the choice belongs to a veterinarian — dose and product class matter for this small species, and permethrin-class dog products are unsafe. All cats and dogs in the home are treated simultaneously with the ferret.",
+        "ru": "Средств от блох, разрешённых именно хорькам, мало, остальные применяют вне инструкции из «кошачьего» арсенала, поэтому выбирать их должен врач — для такого мелкого зверя критичны класс средства и дозировка, а собачьи препараты класса перметрина небезопасны. Всех кошек и собак в доме обрабатывают одновременно с хорьком."
       },
       "sources": [
         {
-          "title": "Merck Veterinary Manual: Ferrets",
-          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets"
+          "title": "Merck Veterinary Manual: Infectious Diseases of Ferrets",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets/infectious-diseases-of-ferrets"
         },
         {
           "title": "CAPC Guidelines: Fleas",
           "url": "https://capcvet.org/guidelines/fleas/"
+        },
+        {
+          "title": "VCA Animal Hospitals: Fleas in Ferrets",
+          "url": "https://vcahospitals.com/know-your-pet/fleas-in-ferrets"
         }
       ]
     },
@@ -1547,8 +1592,8 @@
         "ru": "Хорьки высоко восприимчивы к дирофиляриозу, и из-за крошечного сердца даже один–два взрослых гельминта могут вызвать смертельную сердечную недостаточность, а возможности лечения заражённого хорька крайне ограничены."
       },
       "notes": {
-        "en": "Prevention uses macrocyclic-lactone-class products off-label under veterinary prescription, on the same season logic as for dogs. Diagnosis in ferrets is unreliable — antigen tests often miss single-worm infections — which is one more argument for never skipping the preventive season in endemic regions.",
-        "ru": "Профилактику ведут средствами класса макроциклических лактонов вне инструкции по назначению врача, по той же сезонной логике, что у собак. Диагностика у хорьков ненадёжна — антигенные тесты часто пропускают инвазию единичным гельминтом, — и это ещё один аргумент не пропускать профилактический сезон в эндемичных регионах."
+        "en": "Prevention uses macrocyclic-lactone-class products under veterinary prescription, on the same season logic as for dogs; few of them are licensed for ferrets, the rest are used off-label. Diagnosis in ferrets is difficult — antigen tests can miss infections with a single worm — which is one more argument for never skipping the preventive season in endemic regions.",
+        "ru": "Профилактику ведут средствами класса макроциклических лактонов по назначению врача, по той же сезонной логике, что у собак; хорькам разрешены немногие из них, остальные применяют вне инструкции. Диагностика у хорьков трудна — антигенные тесты могут пропустить инвазию единичным гельминтом, — и это ещё один аргумент не пропускать профилактический сезон в эндемичных регионах."
       },
       "sources": [
         {
@@ -1556,8 +1601,8 @@
           "url": "https://www.merckvetmanual.com/circulatory-system/heartworm-disease/heartworm-disease-in-dogs-cats-and-ferrets"
         },
         {
-          "title": "American Heartworm Society Guidelines",
-          "url": "https://www.heartwormsociety.org/veterinary-resources/american-heartworm-society-guidelines"
+          "title": "Merck Veterinary Manual: Infectious Diseases of Ferrets",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets/infectious-diseases-of-ferrets"
         }
       ]
     },
@@ -1589,13 +1634,13 @@
         "ru": "Один и тот же клещ Otodectes свободно циркулирует между хорьками, кошками и собаками, а у хорьков инвазия часто протекает незаметно до появления тёмных выделений и отита, поэтому плановые осмотры ушей заменяют собой симптомы."
       },
       "notes": {
-        "en": "Dark brown ear discharge in a ferret is normal in small amounts, which is why diagnosis needs microscopy rather than appearance alone. Treatment products are used off-label under veterinary guidance and courses must span the roughly three-week mite life cycle, repeating as prescribed.",
-        "ru": "Тёмно-коричневый ушной секрет у хорька в небольшом количестве — норма, поэтому диагноз ставится микроскопией, а не «на глаз». Препараты применяются вне инструкции под контролем врача, курс должен перекрывать примерно трёхнедельный цикл клеща с повторами по назначению."
+        "en": "Dark brown ear discharge in a ferret is normal in small amounts, which is why diagnosis needs microscopy rather than appearance alone. Some products are licensed for ferrets, others are used off-label, so the veterinarian chooses; courses must span the roughly three-week mite life cycle, repeating as prescribed.",
+        "ru": "Тёмно-коричневый ушной секрет у хорька в небольшом количестве — норма, поэтому диагноз ставится микроскопией, а не «на глаз». Часть препаратов разрешена хорькам, остальные применяют вне инструкции, поэтому средство выбирает врач; курс должен перекрывать примерно трёхнедельный цикл клеща с повторами по назначению."
       },
       "sources": [
         {
-          "title": "Merck Veterinary Manual: Ferrets",
-          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets"
+          "title": "Merck Veterinary Manual: Infectious Diseases of Ferrets",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets/infectious-diseases-of-ferrets"
         },
         {
           "title": "VCA Animal Hospitals: Ear Mites in Cats and Dogs",
